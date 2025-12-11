@@ -1,0 +1,3106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PH Mech Eng Guide</title>
+    <style>
+        * {
+            margin: 1%;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Courier New', monospace;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #eee;
+            padding: 1%;
+        }
+        .container {
+            max-width: 100%;
+            margin: 1%;
+        }
+        h1 {
+            font-size: 1.2rem;
+            color: #ffa500;
+            border-left: 4px solid #ffa500;
+            padding-left: 8px;
+            margin: 1% 0;
+        }
+        .section {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid #333;
+            border-radius: 4px;
+            margin: 1% 0;
+            padding: 1%;
+        }
+        .section-title {
+            font-size: 0.95rem;
+            color: #4ecdc4;
+            font-weight: bold;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px;
+            background: rgba(78, 205, 196, 0.1);
+            border-radius: 3px;
+        }
+        .section-title:hover {
+            background: rgba(78, 205, 196, 0.2);
+        }
+        .content {
+            display: none;
+            padding: 8px;
+            font-size: 0.85rem;
+            line-height: 1.5;
+        }
+        .content.active {
+            display: block;
+        }
+        .formula {
+            background: #0f3460;
+            padding: 6px;
+            margin: 6px 0;
+            border-left: 3px solid #ffa500;
+            font-family: monospace;
+            font-size: 0.8rem;
+        }
+        .important {
+            color: #ff6b6b;
+            font-weight: bold;
+        }
+        ul {
+            margin-left: 15px;
+        }
+        li {
+            margin: 4px 0;
+        }
+        .gear-icon {
+            color: #ffa500;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>⚙️ PH Mechanical Engineers Guide</h1>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>📋 PRC Board Exam Subjects</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Mathematics:</span> Algebra, Calculus, Differential Equations</li>
+                    <li><span class="important">Engineering Mechanics:</span> Statics, Dynamics, Strength of Materials</li>
+                    <li><span class="important">Thermodynamics:</span> Laws, Cycles, Heat Transfer</li>
+                    <li><span class="important">Machine Design:</span> Gears, Shafts, Bearings, Fasteners</li>
+                    <li><span class="important">Fluid Mechanics:</span> Hydraulics, Pneumatics</li>
+                    <li><span class="important">Industrial Engineering:</span> Plant Layout, Production</li>
+                    <li><span class="important">HVAC-R:</span> Air Conditioning & Refrigeration</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔧 Core Formulas</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Stress (σ) = Force / Area = F/A (MPa or psi)</div>
+                <div class="formula">Strain (ε) = ΔL / L₀</div>
+                <div class="formula">Power (P) = Work / Time = Torque × ω (Watts)</div>
+                <div class="formula">Torque (T) = Force × Distance = F × r (N·m)</div>
+                <div class="formula">Efficiency (η) = Output / Input × 100%</div>
+                <div class="formula">Carnot Efficiency = 1 - (T_cold / T_hot)</div>
+                <div class="formula">Shear Stress (τ) = V / A</div>
+                <div class="formula">Bending Stress (σ) = M × c / I</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>⚡ Thermodynamics</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">1st Law: Q = ΔU + W</div>
+                <div class="formula">2nd Law: ΔS ≥ 0 (isolated system)</div>
+                <div class="formula">Ideal Gas: PV = nRT</div>
+                <div class="formula">Enthalpy: H = U + PV</div>
+                <div class="formula">Heat Transfer: Q = mcΔT</div>
+                <ul>
+                    <li><span class="important">Carnot Cycle:</span> Most efficient heat engine</li>
+                    <li><span class="important">Rankine Cycle:</span> Steam power plants</li>
+                    <li><span class="important">Otto Cycle:</span> Gasoline engines</li>
+                    <li><span class="important">Diesel Cycle:</span> Diesel engines</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔩 Machine Design</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Factor of Safety = Ultimate Strength / Working Stress</div>
+                <div class="formula">Gear Ratio = N₁/N₂ = D₂/D₁</div>
+                <div class="formula">Belt Drive: V = πDN / 60</div>
+                <ul>
+                    <li><span class="important">Bolts:</span> Metric (M6, M8, M10), Grades 4.8, 8.8, 10.9</li>
+                    <li><span class="important">Welding:</span> SMAW, GMAW, GTAW, SAW</li>
+                    <li><span class="important">Bearings:</span> Ball, Roller, Thrust, Journal</li>
+                    <li><span class="important">Keys:</span> Square, Rectangular, Woodruff</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>💧 Fluid Mechanics</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Continuity: A₁V₁ = A₂V₂</div>
+                <div class="formula">Bernoulli: P + ½ρV² + ρgh = constant</div>
+                <div class="formula">Reynolds Number: Re = ρVD / μ</div>
+                <div class="formula">Flow Rate: Q = A × V (m³/s)</div>
+                <ul>
+                    <li>Re < 2300: Laminar flow</li>
+                    <li>Re > 4000: Turbulent flow</li>
+                    <li><span class="important">Pumps:</span> Centrifugal, Positive Displacement</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>❄️ HVAC-R Basics</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">COP_cooling = Q_L / W</div>
+                <div class="formula">COP_heating = Q_H / W</div>
+                <div class="formula">Refrigeration Ton = 3.517 kW = 12,000 BTU/hr</div>
+                <ul>
+                    <li><span class="important">Refrigerants:</span> R-134a, R-410A, R-22 (phased out)</li>
+                    <li><span class="important">Components:</span> Compressor, Condenser, Evaporator, Expansion Valve</li>
+                    <li><span class="important">Comfort Zone:</span> 24-26°C, 40-60% RH</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🏭 Materials & Properties</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Steel:</span> Low Carbon (mild), Medium, High Carbon, Stainless</li>
+                    <li><span class="important">Aluminum:</span> 6061, 7075 (aircraft)</li>
+                    <li><span class="important">Cast Iron:</span> Gray, White, Ductile, Malleable</li>
+                    <li><span class="important">Heat Treatment:</span> Annealing, Normalizing, Hardening, Tempering</li>
+                    <li><span class="important">Young's Modulus:</span> Steel ~200 GPa, Aluminum ~70 GPa</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>📐 Unit Conversions</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">1 HP = 746 W = 0.746 kW</div>
+                <div class="formula">1 kW = 1.341 HP</div>
+                <div class="formula">1 MPa = 145 psi</div>
+                <div class="formula">1 bar = 100 kPa = 14.5 psi</div>
+                <div class="formula">1 inch = 25.4 mm</div>
+                <div class="formula">1 kg = 2.205 lb</div>
+                <div class="formula">°C = (°F - 32) × 5/9</div>
+                <div class="formula">°F = °C × 9/5 + 32</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>📜 PRC Requirements</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Education:</span> BS Mechanical Engineering (5 years)</li>
+                    <li><span class="important">Board Exam:</span> Two parts - Written & Practical</li>
+                    <li><span class="important">Passing:</span> 70% general average, no <50% in any subject</li>
+                    <li><span class="important">CPD:</span> 45 units every 3 years for license renewal</li>
+                    <li><span class="important">Professional Tax:</span> Annual payment required</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>💡 Board Exam Tips</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Study 6 months minimum:</span> 4-5 hours daily</li>
+                    <li><span class="important">Master fundamentals:</span> Math, mechanics, thermo first</li>
+                    <li><span class="important">Use review centers:</span> Excel, PRIME, MERIT, PRC-Endorsed</li>
+                    <li><span class="important">Practice problems:</span> 100+ per subject minimum</li>
+                    <li><span class="important">Time management:</span> 1.5 minutes per item average</li>
+                    <li><span class="important">Memorize formulas:</span> Create formula sheets</li>
+                    <li><span class="important">Calculator:</span> Scientific only, no programmable</li>
+                    <li><span class="important">Sleep well:</span> 7-8 hours before exam day</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🎯 Problem Solving Steps</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ol>
+                    <li><span class="important">Read carefully:</span> Identify what's given and required</li>
+                    <li><span class="important">Draw diagram:</span> Visualize the problem</li>
+                    <li><span class="important">List knowns:</span> Write all given values</li>
+                    <li><span class="important">Identify formula:</span> Match to problem type</li>
+                    <li><span class="important">Convert units:</span> Make consistent (SI or English)</li>
+                    <li><span class="important">Solve step-by-step:</span> Show all work</li>
+                    <li><span class="important">Check units:</span> Verify final answer units</li>
+                    <li><span class="important">Verify answer:</span> Does it make sense?</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔨 Practical Design Tips</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Factor of Safety:</span> Use 2-3 for static, 4-6 for dynamic loads</li>
+                    <li><span class="important">Material Selection:</span> Consider cost, availability, machinability</li>
+                    <li><span class="important">Standardize:</span> Use standard sizes for easier sourcing</li>
+                    <li><span class="important">Tolerance:</span> ±0.1mm for general, ±0.01mm for precision</li>
+                    <li><span class="important">Surface Finish:</span> Ra 6.3μm machined, 1.6μm ground</li>
+                    <li><span class="important">Bolt Tightening:</span> Use torque wrench, follow sequence</li>
+                    <li><span class="important">Assembly:</span> Design for easy disassembly & maintenance</li>
+                    <li><span class="important">Documentation:</span> Always keep CAD files and calculations</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>⚙️ Common Calculations</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Belt Length: L = 2C + π(D₁+D₂)/2 + (D₂-D₁)²/4C</div>
+                <div class="formula">Shaft Diameter: d = ³√(16T/πτ)</div>
+                <div class="formula">Spring Rate: k = Gd⁴/8D³N</div>
+                <div class="formula">Critical Speed: Nc = 30/π × √(g/δ)</div>
+                <div class="formula">Pump Power: P = ρgQH/η</div>
+                <div class="formula">Fan Power: P = QΔP/η</div>
+                <div class="formula">Gear Pitch: p = πm (module)</div>
+                <div class="formula">Weld Throat: t = 0.707 × leg size</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🏗️ Manufacturing Processes</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Casting:</span> Sand, Die, Investment - for complex shapes</li>
+                    <li><span class="important">Machining:</span> Turning, Milling, Drilling, Grinding</li>
+                    <li><span class="important">Forming:</span> Forging, Rolling, Extrusion, Drawing</li>
+                    <li><span class="important">Joining:</span> Welding, Brazing, Soldering, Adhesives</li>
+                    <li><span class="important">Sheet Metal:</span> Bending, Punching, Shearing</li>
+                    <li><span class="important">Finishing:</span> Painting, Plating, Anodizing</li>
+                    <li><span class="important">Tolerances:</span> Casting ±1mm, Machining ±0.1mm</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔧 Maintenance Guidelines</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Preventive:</span> Schedule regular inspections</li>
+                    <li><span class="important">Lubrication:</span> Check oil levels weekly, change per schedule</li>
+                    <li><span class="important">Alignment:</span> Check coupling and belt alignment monthly</li>
+                    <li><span class="important">Vibration:</span> Monitor for unusual vibrations</li>
+                    <li><span class="important">Temperature:</span> Check bearing temperatures regularly</li>
+                    <li><span class="important">Noise:</span> Listen for abnormal sounds</li>
+                    <li><span class="important">Documentation:</span> Log all maintenance activities</li>
+                    <li><span class="important">Spare Parts:</span> Keep critical components in stock</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>📊 Philippine Standards</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">PNS:</span> Philippine National Standards</li>
+                    <li><span class="important">PSME Code:</span> Philippine Society of Mechanical Engineers</li>
+                    <li><span class="important">Voltage:</span> 220V, 60Hz single phase / 3-phase</li>
+                    <li><span class="important">Threads:</span> ISO Metric preferred over UNC/UNF</li>
+                    <li><span class="important">Pipe:</span> Schedule 40 common, 80 for high pressure</li>
+                    <li><span class="important">Safety:</span> DOLE DO 13 (Occupational Safety & Health)</li>
+                    <li><span class="important">Boilers:</span> DOLE registration required</li>
+                    <li><span class="important">Pressure Vessels:</span> ASME Section VIII compliance</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>💰 Cost Estimation Tips</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Material Cost:</span> 30-40% of total</li>
+                    <li><span class="important">Labor Cost:</span> 30-50% of total</li>
+                    <li><span class="important">Overhead:</span> 15-25% of total</li>
+                    <li><span class="important">Profit Margin:</span> 10-20% typical</li>
+                    <li><span class="important">Get 3 Quotes:</span> Compare suppliers</li>
+                    <li><span class="important">Local vs Import:</span> Consider lead time and shipping</li>
+                    <li><span class="important">Bulk Discount:</span> Negotiate for large orders</li>
+                    <li><span class="important">Contingency:</span> Add 10-15% buffer</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🎓 Career Paths</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Design Engineer:</span> CAD, simulation, product development</li>
+                    <li><span class="important">Project Engineer:</span> Planning, execution, coordination</li>
+                    <li><span class="important">Maintenance Engineer:</span> Equipment reliability, troubleshooting</li>
+                    <li><span class="important">Manufacturing Engineer:</span> Process improvement, production</li>
+                    <li><span class="important">Quality Engineer:</span> Inspection, testing, standards</li>
+                    <li><span class="important">Sales Engineer:</span> Technical sales, client support</li>
+                    <li><span class="important">HVAC Engineer:</span> Building systems, energy efficiency</li>
+                    <li><span class="important">Plant Manager:</span> Operations, management, strategy</li>
+                    <li><span class="important">Consultant:</span> Independent, multi-industry expertise</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🛠️ Essential Software</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">CAD:</span> AutoCAD, SolidWorks, Inventor, CATIA</li>
+                    <li><span class="important">CAE:</span> ANSYS, Abaqus (FEA), CFD tools</li>
+                    <li><span class="important">CAM:</span> Mastercam, Fusion 360</li>
+                    <li><span class="important">Calculation:</span> MathCAD, MATLAB, Excel</li>
+                    <li><span class="important">Project:</span> MS Project, Primavera</li>
+                    <li><span class="important">Documentation:</span> PDF, MS Office suite</li>
+                    <li><span class="important">Learn:</span> YouTube tutorials, LinkedIn Learning</li>
+                    <li><span class="important">Practice:</span> Use student versions for portfolio</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>⚠️ Safety Reminders</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">PPE Always:</span> Hard hat, safety shoes, glasses</li>
+                    <li><span class="important">Lockout-Tagout:</span> Before maintenance work</li>
+                    <li><span class="important">Confined Space:</span> Gas test, permit, standby required</li>
+                    <li><span class="important">Hot Work:</span> Fire watch, extinguisher nearby</li>
+                    <li><span class="important">Lifting:</span> Know SWL, inspect rigging, clear area</li>
+                    <li><span class="important">Electrical:</span> De-energize, test, ground before work</li>
+                    <li><span class="important">Pressure:</span> Depressurize and cool before opening</li>
+                    <li><span class="important">Report:</span> All near-misses and incidents immediately</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>📐 Drawing Standards</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Title Block:</span> Lower right corner, company info</li>
+                    <li><span class="important">Scale:</span> 1:1, 1:2, 1:5, 1:10 common scales</li>
+                    <li><span class="important">Views:</span> Minimum 3 views (Top, Front, Right)</li>
+                    <li><span class="important">Dimensions:</span> Clear, no overlapping, in mm</li>
+                    <li><span class="important">Line Types:</span> Visible, hidden, center, dimension</li>
+                    <li><span class="important">Tolerances:</span> Geometric (GD&T), positional</li>
+                    <li><span class="important">Notes:</span> Material, finish, heat treatment</li>
+                    <li><span class="important">Revisions:</span> Track all changes with dates</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔩 Fastener Selection</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Bolt Torque: T = K × D × F (K=0.2 typical)</div>
+                <ul>
+                    <li><span class="important">Grade 4.8:</span> General purpose, 400 MPa tensile</li>
+                    <li><span class="important">Grade 8.8:</span> High strength, 800 MPa tensile</li>
+                    <li><span class="important">Grade 10.9:</span> Very high strength, 1000 MPa</li>
+                    <li><span class="important">Stainless:</span> A2-70, A4-80 for corrosive environments</li>
+                    <li><span class="important">Thread Engagement:</span> 1.5D minimum for steel</li>
+                    <li><span class="important">Washers:</span> Use under nut to distribute load</li>
+                    <li><span class="important">Lock Methods:</span> Nyloc, split pin, lockwire, Loctite</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🌡️ Temperature Effects</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Thermal Expansion: ΔL = α × L₀ × ΔT</div>
+                <div class="formula">Thermal Stress: σ = E × α × ΔT</div>
+                <ul>
+                    <li><span class="important">Steel α:</span> 11-13 × 10⁻⁶ /°C</li>
+                    <li><span class="important">Aluminum α:</span> 22-24 × 10⁻⁶ /°C</li>
+                    <li><span class="important">Stainless α:</span> 16-18 × 10⁻⁶ /°C</li>
+                    <li><span class="important">Allow Expansion:</span> Use expansion joints in piping</li>
+                    <li><span class="important">High Temp:</span> Consider creep above 0.4Tm</li>
+                    <li><span class="important">Low Temp:</span> Avoid brittle fracture (use impact tests)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>💨 Compressed Air Systems</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Standard Pressure:</span> 6-7 bar (87-100 psi)</li>
+                    <li><span class="important">Compressor Types:</span> Reciprocating, Screw, Centrifugal</li>
+                    <li><span class="important">Air Treatment:</span> Filter, Regulator, Lubricator (FRL)</li>
+                    <li><span class="important">Pipe Sizing:</span> Velocity 6-9 m/s, avoid pressure drop</li>
+                    <li><span class="important">Leaks:</span> Check regularly, can waste 20-30% capacity</li>
+                    <li><span class="important">Drainage:</span> Install drip legs, drain daily</li>
+                    <li><span class="important">Storage:</span> Receiver tank = 5-10x compressor CFM</li>
+                    <li><span class="important">Safety:</span> Relief valve, pressure gauge, isolate for maintenance</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>⚡ Motor Selection</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Motor Power: P = T × ω / η = T × 2πN / 60η</div>
+                <ul>
+                    <li><span class="important">AC Induction:</span> Most common, 0.5-500 HP</li>
+                    <li><span class="important">Single Phase:</span> 220V, up to 5 HP typical</li>
+                    <li><span class="important">Three Phase:</span> 220V/440V, more efficient</li>
+                    <li><span class="important">Speed:</span> 1800 RPM (4-pole), 3600 RPM (2-pole)</li>
+                    <li><span class="important">Service Factor:</span> 1.15 typical (15% overload capacity)</li>
+                    <li><span class="important">Enclosure:</span> TEFC, ODP, Explosion-proof</li>
+                    <li><span class="important">Efficiency:</span> Premium (IE3) > Standard (IE1)</li>
+                    <li><span class="important">VFD:</span> Variable frequency drive for speed control</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔄 Bearings Guide</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Bearing Life: L₁₀ = (C/P)³ × 10⁶ revolutions</div>
+                <ul>
+                    <li><span class="important">Ball Bearings:</span> Radial loads, high speed, low friction</li>
+                    <li><span class="important">Roller Bearings:</span> Heavy radial loads, lower speed</li>
+                    <li><span class="important">Thrust Bearings:</span> Axial loads only</li>
+                    <li><span class="important">Tapered Roller:</span> Combined radial & axial loads</li>
+                    <li><span class="important">Lubrication:</span> Grease (most), oil bath, oil mist</li>
+                    <li><span class="important">Mounting:</span> Press fit, adapter sleeve, or housing</li>
+                    <li><span class="important">Clearance:</span> C3 for elevated temperatures</li>
+                    <li><span class="important">Life Target:</span> L₁₀ = 10,000-50,000 hours typical</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🛢️ Lubrication Basics</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Viscosity:</span> SAE 10W-40, ISO VG 32, 46, 68, 100</li>
+                    <li><span class="important">Engine Oil:</span> Gasoline engines, frequent changes</li>
+                    <li><span class="important">Hydraulic Oil:</span> ISO VG 32-68, clean & dry</li>
+                    <li><span class="important">Gear Oil:</span> SAE 80W-90, EP additives</li>
+                    <li><span class="important">Grease:</span> NLGI Grade 2 most common, lithium-based</li>
+                    <li><span class="important">Temperature:</span> Higher temp → lower viscosity</li>
+                    <li><span class="important">Intervals:</span> Follow manufacturer recommendations</li>
+                    <li><span class="important">Storage:</span> Cool, dry place, sealed containers</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🎨 Surface Treatments</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Painting:</span> Primer + topcoat, 50-100 μm DFT</li>
+                    <li><span class="important">Powder Coating:</span> Durable, 60-80 μm, oven-cured</li>
+                    <li><span class="important">Galvanizing:</span> Hot-dip zinc coating, corrosion protection</li>
+                    <li><span class="important">Chrome Plating:</span> Hard, decorative, wear-resistant</li>
+                    <li><span class="important">Anodizing:</span> Aluminum oxide layer, colored options</li>
+                    <li><span class="important">Phosphating:</span> Pre-treatment for painting</li>
+                    <li><span class="important">Blackening:</span> Steel, hot or cold oxide process</li>
+                    <li><span class="important">Passivation:</span> Stainless steel, removes free iron</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>📏 Measurement Tools</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Vernier Caliper:</span> 0.02-0.05mm accuracy, 0-150mm range</li>
+                    <li><span class="important">Micrometer:</span> 0.01mm accuracy, 0-25mm increments</li>
+                    <li><span class="important">Dial Indicator:</span> 0.01mm, check runout & flatness</li>
+                    <li><span class="important">Feeler Gauge:</span> Check gaps, 0.05-1.0mm blades</li>
+                    <li><span class="important">Height Gauge:</span> Scribing & measuring heights</li>
+                    <li><span class="important">CMM:</span> Coordinate Measuring Machine, CNC inspection</li>
+                    <li><span class="important">Calibration:</span> Annual calibration required</li>
+                    <li><span class="important">Care:</span> Clean, oil lightly, store in cases</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🧮 Quick Calculations</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Circle Area: A = πr² = 0.7854D²</div>
+                <div class="formula">Pipe Area: A = π(D²-d²)/4</div>
+                <div class="formula">Volume Cylinder: V = πr²h</div>
+                <div class="formula">Volume Sphere: V = 4πr³/3</div>
+                <div class="formula">Weight Steel: W = Volume × 7850 kg/m³</div>
+                <div class="formula">Weight Aluminum: W = Volume × 2700 kg/m³</div>
+                <div class="formula">RPM to rad/s: ω = 2πN/60 = 0.1047N</div>
+                <div class="formula">Linear Speed: V = πDN/60 (m/s)</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🏭 Production Planning</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Cycle Time:</span> Time to complete one unit</li>
+                    <li><span class="important">Takt Time:</span> Available time / Customer demand</li>
+                    <li><span class="important">Lead Time:</span> Order to delivery duration</li>
+                    <li><span class="important">OEE:</span> Overall Equipment Effectiveness (Availability × Performance × Quality)</li>
+                    <li><span class="important">Batch Size:</span> Balance setup vs inventory costs</li>
+                    <li><span class="important">5S:</span> Sort, Set in order, Shine, Standardize, Sustain</li>
+                    <li><span class="important">Kaizen:</span> Continuous improvement mindset</li>
+                    <li><span class="important">JIT:</span> Just-in-time, reduce waste & inventory</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔬 Testing Methods</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Tensile Test:</span> Measure strength, elongation, Young's modulus</li>
+                    <li><span class="important">Hardness Test:</span> Rockwell, Brinell, Vickers methods</li>
+                    <li><span class="important">Impact Test:</span> Charpy, Izod for toughness</li>
+                    <li><span class="important">NDT:</span> Visual, Dye Penetrant, Magnetic Particle</li>
+                    <li><span class="important">UT:</span> Ultrasonic Testing for internal defects</li>
+                    <li><span class="important">RT:</span> Radiographic Testing (X-ray)</li>
+                    <li><span class="important">Hydrostatic:</span> Pressure test 1.5x design pressure</li>
+                    <li><span class="important">Leak Test:</span> Bubble test, pressure decay</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>📝 Report Writing</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Executive Summary:</span> Key findings first page</li>
+                    <li><span class="important">Introduction:</span> Background, objectives, scope</li>
+                    <li><span class="important">Methodology:</span> How data was collected/analyzed</li>
+                    <li><span class="important">Results:</span> Present data with tables/graphs</li>
+                    <li><span class="important">Discussion:</span> Interpret results, compare standards</li>
+                    <li><span class="important">Conclusions:</span> Answer objectives clearly</li>
+                    <li><span class="important">Recommendations:</span> Actionable next steps</li>
+                    <li><span class="important">References:</span> Cite all sources properly</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>💼 Interview Tips</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Research Company:</span> Know products, projects, culture</li>
+                    <li><span class="important">Portfolio:</span> Bring thesis, projects, CAD samples</li>
+                    <li><span class="important">Technical Questions:</span> Review fundamentals before interview</li>
+                    <li><span class="important">STAR Method:</span> Situation, Task, Action, Result</li>
+                    <li><span class="important">Ask Questions:</span> Growth opportunities, team structure</li>
+                    <li><span class="important">Dress Code:</span> Business attire, neat appearance</li>
+                    <li><span class="important">Salary:</span> Research market rates first (₱20k-35k fresh grad)</li>
+                    <li><span class="important">Follow-up:</span> Thank you email within 24 hours</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🌍 Environmental Compliance</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">DENR:</span> Environmental Compliance Certificate (ECC) required</li>
+                    <li><span class="important">Waste Management:</span> Segregate, reduce, reuse, recycle</li>
+                    <li><span class="important">Emissions:</span> Stack testing, opacity monitoring</li>
+                    <li><span class="important">Wastewater:</span> Treatment before discharge, BOD/COD limits</li>
+                    <li><span class="important">Noise:</span> 85 dB(A) max for 8-hour exposure</li>
+                    <li><span class="important">Hazardous Waste:</span> Proper labeling, storage, disposal</li>
+                    <li><span class="important">ISO 14001:</span> Environmental Management System</li>
+                    <li><span class="important">Energy Audit:</span> Identify savings opportunities</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔌 Power Transmission</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">V-Belt:</span> 95-98% efficient, easy maintenance, 3-5m centers</li>
+                    <li><span class="important">Flat Belt:</span> 98% efficient, long centers, low noise</li>
+                    <li><span class="important">Timing Belt:</span> No slip, precise positioning, no lubrication</li>
+                    <li><span class="important">Chain Drive:</span> 97-98% efficient, heavy duty, needs lube</li>
+                    <li><span class="important">Gear Drive:</span> 95-99% efficient, compact, high torque</li>
+                    <li><span class="important">Belt Tension:</span> Check deflection 1-2% of center distance</li>
+                    <li><span class="important">Alignment:</span> Critical for belt life, use laser tools</li>
+                    <li><span class="important">Speed Ratio:</span> Max 6:1 for belts, 10:1 for gears</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🏗️ Structural Analysis</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Moment of Inertia (I-beam): I = bh³/12</div>
+                <div class="formula">Section Modulus: S = I/c</div>
+                <div class="formula">Deflection (beam): δ = PL³/3EI (cantilever)</div>
+                <ul>
+                    <li><span class="important">Beam Types:</span> Simple, Cantilever, Continuous, Fixed</li>
+                    <li><span class="important">Load Types:</span> Point, Distributed, Moment</li>
+                    <li><span class="important">Shear & Moment:</span> Draw V and M diagrams</li>
+                    <li><span class="important">Deflection Limit:</span> L/360 for floors, L/240 for roofs</li>
+                    <li><span class="important">Steel Sections:</span> W, S, C, L, HSS profiles</li>
+                    <li><span class="important">Buckling:</span> Check slenderness ratio for columns</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🌊 Pump Selection</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Total Head: H = Static head + Friction loss + Velocity head</div>
+                <div class="formula">NPSH Available: NPSH_A = P_atm - P_vp - h_static - h_friction</div>
+                <ul>
+                    <li><span class="important">Centrifugal:</span> High flow, low-medium head, 60-85% efficient</li>
+                    <li><span class="important">Positive Displacement:</span> Low flow, high head, viscous fluids</li>
+                    <li><span class="important">Multistage:</span> Very high heads, boiler feed</li>
+                    <li><span class="important">Submersible:</span> Deep wells, sewage applications</li>
+                    <li><span class="important">Affinity Laws:</span> Q∝N, H∝N², P∝N³</li>
+                    <li><span class="important">NPSH:</span> Must have NPSH_A > NPSH_R to avoid cavitation</li>
+                    <li><span class="important">Impeller Trim:</span> Can reduce diameter to match curve</li>
+                    <li><span class="important">BEP:</span> Operate near Best Efficiency Point (80-110%)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔥 Boiler Operations</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Types:</span> Fire-tube, Water-tube, Electric</li>
+                    <li><span class="important">Fuels:</span> Bunker oil, LPG, Natural gas, Coal, Biomass</li>
+                    <li><span class="important">Water Treatment:</span> Softening, deaeration, chemical dosing</li>
+                    <li><span class="important">Blowdown:</span> Surface 1x/shift, Bottom 1x/day minimum</li>
+                    <li><span class="important">Safety Valve:</span> Set at MAWP, test annually</li>
+                    <li><span class="important">Efficiency:</span> 80-85% typical, monitor stack temp</li>
+                    <li><span class="important">Low Water:</span> Most critical safety issue, automatic cutoff</li>
+                    <li><span class="important">PRC License:</span> Boiler operator license required in PH</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🧊 Refrigeration Cycle</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Refrigeration Effect: Q_E = ṁ(h₁ - h₄)</div>
+                <div class="formula">Compressor Work: W = ṁ(h₂ - h₁)</div>
+                <ul>
+                    <li><span class="important">Process 1-2:</span> Compression (compressor, work input)</li>
+                    <li><span class="important">Process 2-3:</span> Condensation (condenser, heat rejection)</li>
+                    <li><span class="important">Process 3-4:</span> Expansion (TXV, pressure drop)</li>
+                    <li><span class="important">Process 4-1:</span> Evaporation (evaporator, cooling effect)</li>
+                    <li><span class="important">Superheat:</span> 5-10°C at evaporator outlet</li>
+                    <li><span class="important">Subcooling:</span> 3-5°C at condenser outlet</li>
+                    <li><span class="important">Pressure Test:</span> 1.5x design pressure with nitrogen</li>
+                    <li><span class="important">Vacuum:</span> 500 microns before charging refrigerant</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>⚙️ Gear Design</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Pitch Circle: D = mZ (m=module, Z=teeth)</div>
+                <div class="formula">Center Distance: C = (Z₁+Z₂)m/2</div>
+                <ul>
+                    <li><span class="important">Spur Gears:</span> Parallel shafts, 95-98% efficient</li>
+                    <li><span class="important">Helical Gears:</span> Smoother, quieter, axial thrust</li>
+                    <li><span class="important">Bevel Gears:</span> Intersecting shafts, 90° typical</li>
+                    <li><span class="important">Worm Gears:</span> High ratio, 50-90% efficient, self-locking</li>
+                    <li><span class="important">Pressure Angle:</span> 20° standard, 14.5° older designs</li>
+                    <li><span class="important">Module:</span> m = 1, 1.5, 2, 2.5, 3, 4, 5 (mm) common</li>
+                    <li><span class="important">Backlash:</span> 0.04-0.08mm per module</li>
+                    <li><span class="important">Material:</span> Case-hardened steel for high load</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🌀 Vibration Analysis</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">1x RPM:</span> Unbalance (most common issue)</li>
+                    <li><span class="important">2x RPM:</span> Misalignment, looseness</li>
+                    <li><span class="important">3x+ RPM:</span> Severe misalignment</li>
+                    <li><span class="important">Subsynchronous:</span> Bearing wear, oil whirl</li>
+                    <li><span class="important">High Frequency:</span> Bearing defects, gear mesh</li>
+                    <li><span class="important">Balancing:</span> ISO 1940 Grade G 6.3 for general machinery</li>
+                    <li><span class="important">Limits:</span> 2.5 mm/s RMS acceptable, >10 mm/s alarm</li>
+                    <li><span class="important">Tools:</span> Accelerometer, FFT analyzer, laser tach</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔧 Troubleshooting Guide</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Overheating Motor:</span> Check ventilation, load, voltage, bearings</li>
+                    <li><span class="important">Pump No Flow:</span> Check rotation, prime, suction strainer, valves</li>
+                    <li><span class="important">High Vibration:</span> Balance, align, check mounts, bearings</li>
+                    <li><span class="important">Belt Slipping:</span> Increase tension, check pulley alignment</li>
+                    <li><span class="important">Excessive Noise:</span> Lubricate, check clearances, alignment</li>
+                    <li><span class="important">Leaking Shaft Seal:</span> Replace seal, check shaft surface, alignment</li>
+                    <li><span class="important">Cannot Start:</span> Check power, fuses, thermal overload, controls</li>
+                    <li><span class="important">Frequent Trips:</span> Check load, current, motor condition</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>📊 Quality Control</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Inspection Plan:</span> First piece, in-process, final</li>
+                    <li><span class="important">Seven Tools:</span> Histogram, Pareto, Fishbone, Control chart, etc</li>
+                    <li><span class="important">Control Charts:</span> X-bar and R charts for variables</li>
+                    <li><span class="important">Cp/Cpk:</span> Process capability, Cpk >1.33 target</li>
+                    <li><span class="important">Six Sigma:</span> 3.4 defects per million opportunities</li>
+                    <li><span class="important">Sampling:</span> AQL 1.5 to 2.5 for general level</li>
+                    <li><span class="important">Root Cause:</span> 5 Whys method, Fishbone diagram</li>
+                    <li><span class="important">CAPA:</span> Corrective & Preventive Action system</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>💻 CAD Best Practices</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Layers:</span> Organize by dimension, centerline, text, objects</li>
+                    <li><span class="important">Naming:</span> Use consistent part numbering system</li>
+                    <li><span class="important">Templates:</span> Create company standard templates</li>
+                    <li><span class="important">Constraints:</span> Fully constrain sketches before extrude</li>
+                    <li><span class="important">Relations:</span> Use design intent, link dimensions</li>
+                    <li><span class="important">Assemblies:</span> Use mates properly, check interference</li>
+                    <li><span class="important">Drawing Views:</span> ISO projection, hidden lines dashed</li>
+                    <li><span class="important">Backup:</span> Save versions, use PDM/PLM system</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🛠️ Workshop Safety</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Machine Guards:</span> Never remove or bypass during operation</li>
+                    <li><span class="important">Emergency Stop:</span> Know location, test monthly</li>
+                    <li><span class="important">Hand Tools:</span> Inspect before use, proper tool for job</li>
+                    <li><span class="important">Grinding:</span> Face shield, stand to side, check wheel</li>
+                    <li><span class="important">Lifting:</span> Bend knees, team lift >25kg, use equipment</li>
+                    <li><span class="important">Housekeeping:</span> Clean spills immediately, clear walkways</li>
+                    <li><span class="important">Fire Safety:</span> Know extinguisher types, pull-aim-squeeze-sweep</li>
+                    <li><span class="important">First Aid:</span> Know location of kit, trained first aider</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>📚 Reference Books</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Shigley:</span> Mechanical Engineering Design (machine design)</li>
+                    <li><span class="important">Marks':</span> Standard Handbook for Mechanical Engineers</li>
+                    <li><span class="important">Machinery's:</span> Handbook (manufacturing bible)</li>
+                    <li><span class="important">Cengel:</span> Thermodynamics & Heat Transfer</li>
+                    <li><span class="important">White:</span> Fluid Mechanics</li>
+                    <li><span class="important">Beer & Johnston:</span> Mechanics of Materials</li>
+                    <li><span class="important">Stoecker:</span> Refrigeration & Air Conditioning</li>
+                    <li><span class="important">PSME Codes:</span> Philippine mechanical engineering standards</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🎯 Time Management</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Prioritize:</span> Urgent + Important first (Eisenhower matrix)</li>
+                    <li><span class="important">Daily Plan:</span> List 3 must-do tasks each morning</li>
+                    <li><span class="important">Focus Time:</span> 2-hour blocks for complex work</li>
+                    <li><span class="important">Meetings:</span> Agenda required, timebox discussions</li>
+                    <li><span class="important">Emails:</span> Check 2-3 times daily, not constantly</li>
+                    <li><span class="important">Templates:</span> Reuse calculations, reports, checklists</li>
+                    <li><span class="important">Delegate:</span> What others can do 80% as good</li>
+                    <li><span class="important">Learn to Say No:</span> Protect time for critical work</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🌟 Career Growth</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Get Licensed:</span> Pass board exam ASAP, opens doors</li>
+                    <li><span class="important">Specialize:</span> Choose niche (HVAC, piping, automation, etc)</li>
+                    <li><span class="important">Certifications:</span> PMP, Six Sigma, Welding Inspector</li>
+                    <li><span class="important">Network:</span> Join PSME, attend seminars, LinkedIn</li>
+                    <li><span class="important">Side Projects:</span> Build portfolio, freelance design</li>
+                    <li><span class="important">Teach Others:</span> Best way to master fundamentals</li>
+                    <li><span class="important">Stay Updated:</span> New materials, software, methods</li>
+                    <li><span class="important">Document Work:</span> Keep records for future reference</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>📱 Useful Apps & Tools</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Unit Converters:</span> ConvertPad, Unit Converter Pro</li>
+                    <li><span class="important">Calculators:</span> RealCalc, MechCalc, EngiCalc</li>
+                    <li><span class="important">Reference:</span> Engineering Toolbox, Machinery's Handbook app</li>
+                    <li><span class="important">CAD Viewer:</span> eDrawings, AutoCAD mobile</li>
+                    <li><span class="important">Materials:</span> MatWeb, Total Materia</li>
+                    <li><span class="important">Standards:</span> SAE Mobilus, ASTM Compass</li>
+                    <li><span class="important">Project Mgmt:</span> Trello, Asana, Microsoft Project</li>
+                    <li><span class="important">Notes:</span> OneNote, Notion, Evernote</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔬 Failure Analysis Methods</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Visual Inspection:</span> First step, magnifying glass, photos</li>
+                    <li><span class="important">Fracture Surface:</span> Brittle (granular), Ductile (fibrous)</li>
+                    <li><span class="important">Fatigue:</span> Beach marks, crack initiation point visible</li>
+                    <li><span class="important">Overload:</span> Sudden failure, gross deformation</li>
+                    <li><span class="important">Corrosion:</span> Pitting, uniform, galvanic, stress-corrosion</li>
+                    <li><span class="important">Wear:</span> Adhesive, abrasive, erosive, fretting</li>
+                    <li><span class="important">Root Cause:</span> 5 Whys, Fishbone, Fault Tree Analysis</li>
+                    <li><span class="important">Prevention:</span> Design change, material upgrade, maintenance</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>⚡ Energy Efficiency</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Motor Loading:</span> Run at 75-100% load for best efficiency</li>
+                    <li><span class="important">VFD Benefits:</span> 30-50% energy savings for variable loads</li>
+                    <li><span class="important">Compressed Air:</span> Fix leaks = 20-30% savings immediately</li>
+                    <li><span class="important">Insulation:</span> Pipes, ducts, tanks to reduce heat loss</li>
+                    <li><span class="important">Heat Recovery:</span> Exhaust, condenser heat for preheating</li>
+                    <li><span class="important">LED Lighting:</span> 75% less energy than incandescent</li>
+                    <li><span class="important">Power Factor:</span> Install capacitors, target PF >0.95</li>
+                    <li><span class="important">Monitoring:</span> Energy meters, trend analysis, KPIs</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🎓 Design Principles</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">KISS:</span> Keep It Simple, Stupid - simplicity is best</li>
+                    <li><span class="important">DFM:</span> Design for Manufacturing - easy to produce</li>
+                    <li><span class="important">DFA:</span> Design for Assembly - minimize parts/steps</li>
+                    <li><span class="important">Standardization:</span> Use standard parts when possible</li>
+                    <li><span class="important">Modularity:</span> Replaceable modules for easy maintenance</li>
+                    <li><span class="important">Redundancy:</span> Backup systems for critical functions</li>
+                    <li><span class="important">Fail-Safe:</span> Fail to safe state, not dangerous mode</li>
+                    <li><span class="important">Accessibility:</span> Easy to inspect, maintain, repair</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔨 Welding Techniques</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">SMAW (Stick):</span> Most versatile, outdoor OK, slag removal</li>
+                    <li><span class="important">GMAW (MIG):</span> Fast, clean, thin materials, shielding gas</li>
+                    <li><span class="important">GTAW (TIG):</span> Highest quality, aluminum, thin sheets</li>
+                    <li><span class="important">FCAW:</span> Flux-cored, high deposition, windy conditions</li>
+                    <li><span class="important">Preheat:</span> Thick sections, high carbon steel to prevent cracks</li>
+                    <li><span class="important">Interpass Temp:</span> 150-300°C to control cooling rate</li>
+                    <li><span class="important">Post-Weld:</span> Stress relief heat treatment for critical welds</li>
+                    <li><span class="important">Inspection:</span> Visual, dye penetrant, UT, RT per code</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>📐 Tolerance Stack-Up</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Worst Case: Total = Σ(tolerances)</div>
+                <div class="formula">RSS Method: Total = √(Σtol²) (statistical)</div>
+                <ul>
+                    <li><span class="important">Chain Dimensions:</span> Accumulate tolerances in assembly</li>
+                    <li><span class="important">Datum Reference:</span> Dimension from common datum to reduce stack</li>
+                    <li><span class="important">Critical Dims:</span> Tighter tolerance, less critical can be loose</li>
+                    <li><span class="important">GD&T:</span> Geometric Dimensioning & Tolerancing for clarity</li>
+                    <li><span class="important">Clearance Fit:</span> H7/g6 for shafts, holes</li>
+                    <li><span class="important">Interference Fit:</span> H7/p6 for press fits</li>
+                    <li><span class="important">Transition Fit:</span> H7/k6, H7/n6 for location</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🌊 Hydraulic Systems</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Force: F = P × A (Pressure × Area)</div>
+                <div class="formula">Flow Rate: Q = A × V = Volume/Time</div>
+                <ul>
+                    <li><span class="important">Working Pressure:</span> 150-200 bar typical industrial</li>
+                    <li><span class="important">Pump Types:</span> Gear, Vane, Piston (increasing pressure)</li>
+                    <li><span class="important">Valves:</span> Directional, Pressure relief, Flow control</li>
+                    <li><span class="important">Cylinder:</span> Single/double acting, stroke calculation</li>
+                    <li><span class="important">Oil Grade:</span> ISO VG 32-68, clean filtered to 10 micron</li>
+                    <li><span class="important">Temperature:</span> Keep 40-60°C, heat exchanger if needed</li>
+                    <li><span class="important">Leaks:</span> Check seals, fittings, pressure drops</li>
+                    <li><span class="important">Accumulator:</span> Store energy, dampen pulsations</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔧 Piping Design</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Schedule:</span> Sch 40 standard, 80 high pressure, 10 low</li>
+                    <li><span class="important">Velocity:</span> Water 1-3 m/s, steam 15-30 m/s, air 5-20 m/s</li>
+                    <li><span class="important">Supports:</span> Every 3-6m for steel pipe</li>
+                    <li><span class="important">Expansion Loop:</span> Allow thermal expansion/contraction</li>
+                    <li><span class="important">Slope:</span> 1:100 for drainage, low points have drains</li>
+                    <li><span class="important">Valves:</span> Gate (on-off), Globe (throttle), Ball, Check</li>
+                    <li><span class="important">Flanges:</span> 150# (20 bar), 300# (50 bar) ratings</li>
+                    <li><span class="important">Insulation:</span> Hot >60°C, cold <10°C to prevent condensation</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🎯 Lean Manufacturing</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">7 Wastes:</span> Transport, Inventory, Motion, Waiting, Overproduction, Over-processing, Defects</li>
+                    <li><span class="important">Value Stream Map:</span> Document current & future state</li>
+                    <li><span class="important">Kanban:</span> Visual pull system, replenish as consumed</li>
+                    <li><span class="important">Poka-Yoke:</span> Error-proofing, prevent mistakes</li>
+                    <li><span class="important">SMED:</span> Single Minute Exchange of Dies, quick changeover</li>
+                    <li><span class="important">Andon:</span> Visual management, signal problems immediately</li>
+                    <li><span class="important">Gemba Walk:</span> Go see actual place, actual work</li>
+                    <li><span class="important">Kaizen Events:</span> Focused improvement workshops</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>⚙️ CNC Machining</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">G-Code:</span> G00 rapid, G01 linear, G02/03 circular</li>
+                    <li><span class="important">Speeds:</span> RPM = (Cutting speed × 1000) / (π × D)</li>
+                    <li><span class="important">Feeds:</span> mm/min = RPM × teeth × chip load</li>
+                    <li><span class="important">Tool Materials:</span> HSS, Carbide, Ceramic, CBN, Diamond</li>
+                    <li><span class="important">Coolant:</span> Flood, mist, through-tool for heat/chip removal</li>
+                    <li><span class="important">Tolerances:</span> ±0.05mm standard, ±0.01mm precision</li>
+                    <li><span class="important">Surface Finish:</span> Roughing 12.5μm, Finishing 1.6μm</li>
+                    <li><span class="important">Fixturing:</span> Vise, clamps, jigs for repeatability</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔋 Battery & Power Backup</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">UPS Types:</span> Standby, Line-interactive, Online (best)</li>
+                    <li><span class="important">Sizing:</span> Load (VA) × Runtime / Battery voltage</li>
+                    <li><span class="important">Lead-Acid:</span> Cheapest, 3-5 year life, heavy</li>
+                    <li><span class="important">Lithium:</span> Light, 10+ years, expensive upfront</li>
+                    <li><span class="important">Charging:</span> Float 2.25V/cell, equalize periodically</li>
+                    <li><span class="important">Maintenance:</span> Check voltage, specific gravity, terminals</li>
+                    <li><span class="important">Temperature:</span> 25°C ideal, derate at high temp</li>
+                    <li><span class="important">Backup Time:</span> Critical loads 30-60 min typical</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🌡️ Heat Treatment Process</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Annealing:</span> Heat to 850°C, slow cool - soften, relieve stress</li>
+                    <li><span class="important">Normalizing:</span> Heat to 900°C, air cool - refine grain</li>
+                    <li><span class="important">Hardening:</span> Heat to 850°C, quench - maximum hardness</li>
+                    <li><span class="important">Tempering:</span> Heat to 200-650°C - reduce brittleness</li>
+                    <li><span class="important">Case Hardening:</span> Carburize surface, hard shell + tough core</li>
+                    <li><span class="important">Induction:</span> Localized hardening, fast, selective</li>
+                    <li><span class="important">Quench Media:</span> Water (fast), Oil (medium), Air (slow)</li>
+                    <li><span class="important">Testing:</span> Rockwell C scale for hardened steel</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>📊 Project Management</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">WBS:</span> Work Breakdown Structure - decompose project</li>
+                    <li><span class="important">Gantt Chart:</span> Timeline, dependencies, milestones</li>
+                    <li><span class="important">Critical Path:</span> Longest sequence, determines duration</li>
+                    <li><span class="important">Float/Slack:</span> Flexibility in non-critical activities</li>
+                    <li><span class="important">Earned Value:</span> PV, EV, AC to track performance</li>
+                    <li><span class="important">Risk Register:</span> Identify, assess, mitigate risks</li>
+                    <li><span class="important">Stakeholders:</span> Identify, analyze, engage appropriately</li>
+                    <li><span class="important">Change Control:</span> Formal process for scope changes</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔍 Reverse Engineering</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Disassembly:</span> Document, photograph each step carefully</li>
+                    <li><span class="important">Measurements:</span> Caliper, micrometer, CMM for accuracy</li>
+                    <li><span class="important">3D Scanning:</span> Laser/optical scanner for complex shapes</li>
+                    <li><span class="important">CAD Recreation:</span> Model from measurements and scans</li>
+                    <li><span class="important">Material Testing:</span> Hardness, composition analysis</li>
+                    <li><span class="important">Function Analysis:</span> Understand how it works, forces, loads</li>
+                    <li><span class="important">Documentation:</span> Complete drawings, BOM, assembly sequence</li>
+                    <li><span class="important">Improvement:</span> Identify opportunities while recreating</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🛡️ Corrosion Prevention</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Material Selection:</span> Stainless, aluminum, galvanized steel</li>
+                    <li><span class="important">Coatings:</span> Paint, powder coat, zinc plating</li>
+                    <li><span class="important">Cathodic Protection:</span> Sacrificial anodes (zinc, magnesium)</li>
+                    <li><span class="important">Design:</span> Avoid crevices, water traps, dissimilar metals</li>
+                    <li><span class="important">Environment Control:</span> Dehumidify, ventilate, control pH</li>
+                    <li><span class="important">Galvanic Series:</span> Separate dissimilar metals, use insulators</li>
+                    <li><span class="important">Passivation:</span> Stainless steel chemical treatment</li>
+                    <li><span class="important">Inspection:</span> Regular checks, early detection critical</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🎯 Root Cause Analysis</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">5 Whys:</span> Ask why 5 times to reach root cause</li>
+                    <li><span class="important">Fishbone (Ishikawa):</span> Man, Machine, Material, Method, Environment</li>
+                    <li><span class="important">Pareto Chart:</span> 80/20 rule, focus on vital few</li>
+                    <li><span class="important">Fault Tree:</span> Top-down logical diagram of failures</li>
+                    <li><span class="important">FMEA:</span> Failure Mode Effects Analysis - proactive</li>
+                    <li><span class="important">8D Method:</span> 8 disciplines problem solving</li>
+                    <li><span class="important">Data Collection:</span> Facts not opinions, measure don't assume</li>
+                    <li><span class="important">Verification:</span> Implement solution, confirm effectiveness</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔄 Stress Concentration</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Stress Concentration Factor: K_t = σ_max / σ_nominal</div>
+                <ul>
+                    <li><span class="important">Sharp Corners:</span> Highest stress, avoid 90° internal corners</li>
+                    <li><span class="important">Fillets:</span> Use radius r > 0.3t minimum, larger is better</li>
+                    <li><span class="important">Holes:</span> K_t ≈ 3 for small holes in infinite plate</li>
+                    <li><span class="important">Keyways:</span> Major stress riser, use sled runner profile</li>
+                    <li><span class="important">Threads:</span> K_t = 3-5, rolled better than cut threads</li>
+                    <li><span class="important">Welds:</span> Grind smooth, no undercut, full penetration</li>
+                    <li><span class="important">Notch Sensitivity:</span> q = 0 (no effect) to 1 (full effect)</li>
+                    <li><span class="important">Fatigue Factor:</span> K_f = 1 + q(K_t - 1)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>⚙️ Shaft Design Methods</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Torsional Stress: τ = Tr/J = 16T/πd³</div>
+                <div class="formula">Bending + Torsion: d³ = 16/(πS_y) × √(M² + T²)</div>
+                <ul>
+                    <li><span class="important">Critical Speed:</span> Nc = 946/√δ (δ in mm)</li>
+                    <li><span class="important">Operating Speed:</span> Keep below 0.7-0.8 × N_critical</li>
+                    <li><span class="important">Key Size:</span> Width = d/4, Length = 1.5d minimum</li>
+                    <li><span class="important">Shoulder Fillet:</span> r = 0.02-0.06 × shaft diameter</li>
+                    <li><span class="important">Bearing Fit:</span> j6 or k6 for rotating shaft</li>
+                    <li><span class="important">Deflection Limit:</span> 0.01° per meter for gears</li>
+                    <li><span class="important">Material:</span> EN8, EN19, EN24, 4140 common grades</li>
+                    <li><span class="important">Surface Finish:</span> 1.6 μm Ra for bearing seats</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>💨 Ventilation Design</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Air Changes: ACH = CFM × 60 / Volume</div>
+                <div class="formula">Fan Power: BHP = CFM × P / (6356 × η)</div>
+                <ul>
+                    <li><span class="important">Fresh Air:</span> 25-30 CFM per person minimum</li>
+                    <li><span class="important">Kitchen:</span> 15-30 ACH, hood capture velocity 100 fpm</li>
+                    <li><span class="important">Toilets:</span> 8-10 ACH, negative pressure vs adjacent rooms</li>
+                    <li><span class="important">Factories:</span> 6-12 ACH depending on heat/contaminants</li>
+                    <li><span class="important">Duct Velocity:</span> Main 1000-1500 fpm, Branch 600-900 fpm</li>
+                    <li><span class="important">Static Pressure:</span> 0.5-1.5" WG typical systems</li>
+                    <li><span class="important">Fan Types:</span> Axial (high flow), Centrifugal (high pressure)</li>
+                    <li><span class="important">Dampers:</span> Manual, motorized, fire-rated as required</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔩 Spring Design</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Spring Rate: k = Gd⁴/(8D³N) (N/mm)</div>
+                <div class="formula">Shear Stress: τ = 8KFD/(πd³)</div>
+                <ul>
+                    <li><span class="important">Spring Index:</span> C = D/d, use C = 6-12 typical</li>
+                    <li><span class="important">Wahl Factor:</span> K = (4C-1)/(4C-4) + 0.615/C</li>
+                    <li><span class="important">Free Length:</span> L₀ = Solid length + Max deflection + clearance</li>
+                    <li><span class="important">Coil Ends:</span> Plain, ground, squared & ground</li>
+                    <li><span class="important">Materials:</span> Music wire, Oil-tempered, Stainless steel</li>
+                    <li><span class="important">Surge:</span> Avoid resonance, N₁ = critical frequency</li>
+                    <li><span class="important">Fatigue:</span> Use Goodman line for varying loads</li>
+                    <li><span class="important">Buckling:</span> Check L₀/D ratio, use guide if >4</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🌡️ Thermal Management</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Heat Transfer: Q = hAΔT (convection)</div>
+                <div class="formula">Conduction: Q = kA(T₁-T₂)/L</div>
+                <ul>
+                    <li><span class="important">Copper k:</span> 400 W/m·K excellent conductor</li>
+                    <li><span class="important">Aluminum k:</span> 205 W/m·K good & lightweight</li>
+                    <li><span class="important">Steel k:</span> 50 W/m·K moderate conductor</li>
+                    <li><span class="important">Natural Convection:</span> h = 5-25 W/m²·K</li>
+                    <li><span class="important">Forced Air:</span> h = 25-250 W/m²·K depending on velocity</li>
+                    <li><span class="important">Heat Sinks:</span> Fins increase surface area dramatically</li>
+                    <li><span class="important">Thermal Paste:</span> Fill air gaps, k = 3-8 W/m·K</li>
+                    <li><span class="important">Heat Pipes:</span> Very efficient, 10-100x better than copper</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔧 Bolt Preload</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Preload: F_i = 0.75 × F_proof (reused bolts)</div>
+                <div class="formula">Torque: T = KDF_i (K=0.2 typical)</div>
+                <ul>
+                    <li><span class="important">Purpose:</span> Prevent joint separation, distribute load</li>
+                    <li><span class="important">Tension Area:</span> A_t = 0.7854(d - 0.9382/n)²</li>
+                    <li><span class="important">Proof Load:</span> F_p = S_p × A_t (S_p from grade)</li>
+                    <li><span class="important">Joint Stiffness:</span> Higher k_joint better load distribution</li>
+                    <li><span class="important">Torque Method:</span> ±25% accuracy, most common</li>
+                    <li><span class="important">Angle Method:</span> Turn-of-nut, more accurate</li>
+                    <li><span class="important">Stretch Method:</span> Ultrasonic, most accurate</li>
+                    <li><span class="important">Reuse:</span> Grade 8.8+ reuse OK if not yielded</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🎨 Plastic Design Tips</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Wall Thickness:</span> Uniform 1.5-3mm, avoid thick sections</li>
+                    <li><span class="important">Draft Angle:</span> 0.5-2° for easy mold release</li>
+                    <li><span class="important">Ribs:</span> 0.5-0.75 × wall thickness, radius at base</li>
+                    <li><span class="important">Bosses:</span> For threaded inserts, wall 2× insert OD</li>
+                    <li><span class="important">Undercuts:</span> Avoid or use side actions (expensive)</li>
+                    <li><span class="important">Gate Location:</span> Affects flow, weld lines, appearance</li>
+                    <li><span class="important">Shrinkage:</span> 0.5-2% depending on material</li>
+                    <li><span class="important">Materials:</span> ABS, PC, PP, Nylon, POM common</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔌 Motor Control Methods</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">DOL Starter:</span> Direct-On-Line, simple, full voltage start</li>
+                    <li><span class="important">Star-Delta:</span> Reduce starting current to 33%, >5HP motors</li>
+                    <li><span class="important">Soft Starter:</span> Gradual voltage ramp, reduce mechanical stress</li>
+                    <li><span class="important">VFD:</span> Variable frequency, speed control, energy savings</li>
+                    <li><span class="important">Starting Current:</span> 5-7× full load current for DOL</li>
+                    <li><span class="important">Inrush Protection:</span> Overload relay, 115-125% FLA setting</li>
+                    <li><span class="important">Power Factor:</span> Improve with capacitors or VFD</li>
+                    <li><span class="important">Enclosure:</span> IP55 outdoor, IP65 washdown areas</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>📐 GD&T Principles</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Datum:</span> Reference plane, establish with A, B, C hierarchy</li>
+                    <li><span class="important">Flatness:</span> Surface variation, no datum needed</li>
+                    <li><span class="important">Straightness:</span> Line element tolerance</li>
+                    <li><span class="important">Circularity:</span> Roundness at any cross-section</li>
+                    <li><span class="important">Cylindricity:</span> Entire cylindrical surface tolerance</li>
+                    <li><span class="important">Perpendicularity:</span> 90° to datum within tolerance</li>
+                    <li><span class="important">Position:</span> True position ±tolerance zone diameter</li>
+                    <li><span class="important">Runout:</span> Total or circular runout tolerance</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🌊 Cooling Tower Design</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Range: R = T_in - T_out (cooling achieved)</div>
+                <div class="formula">Approach: A = T_out - T_wb (efficiency indicator)</div>
+                <ul>
+                    <li><span class="important">Types:</span> Induced draft, forced draft, natural draft</li>
+                    <li><span class="important">Fill Material:</span> Film or splash type, increase contact area</li>
+                    <li><span class="important">Water Flow:</span> 3 GPM per ton of refrigeration typical</li>
+                    <li><span class="important">Approach Temp:</span> 3-5°F good, 7-10°F acceptable</li>
+                    <li><span class="important">Blowdown:</span> 2-5% to control TDS, prevent scaling</li>
+                    <li><span class="important">Makeup Water:</span> Evaporation + Blowdown + Drift losses</li>
+                    <li><span class="important">Treatment:</span> Biocide, scale inhibitor, pH control</li>
+                    <li><span class="important">Legionella:</span> Keep water <20°C or >60°C, clean regularly</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔨 Forging Techniques</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Open Die:</span> Simple shapes, large parts, flexible</li>
+                    <li><span class="important">Closed Die:</span> Complex shapes, tight tolerances, high volume</li>
+                    <li><span class="important">Hot Forging:</span> >0.6Tm, reduced force, better flow</li>
+                    <li><span class="important">Cold Forging:</span> Room temp, better finish, work hardening</li>
+                    <li><span class="important">Flash:</span> Excess material, ensures die fill</li>
+                    <li><span class="important">Draft Angle:</span> 3-7° for easy removal from dies</li>
+                    <li><span class="important">Grain Flow:</span> Follows part contour, increases strength</li>
+                    <li><span class="important">Applications:</span> Crankshafts, connecting rods, gears, tools</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>⚡ Electrical Safety</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Voltage Levels:</span> <50V safe, 220V caution, >400V danger</li>
+                    <li><span class="important">LOTO:</span> Lock-Out Tag-Out before any electrical work</li>
+                    <li><span class="important">Test Before Touch:</span> Use voltage tester, assume live</li>
+                    <li><span class="important">Grounding:</span> Essential, check ground resistance <5Ω</li>
+                    <li><span class="important">GFCI/RCD:</span> Ground fault protection, 30mA trip</li>
+                    <li><span class="important">Arc Flash:</span> PPE required, calculate incident energy</li>
+                    <li><span class="important">Working Distance:</span> Maintain safe clearance per voltage</li>
+                    <li><span class="important">Qualified Person:</span> Only trained personnel for live work</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🎯 Value Engineering</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Definition:</span> Maximize value, maintain function, reduce cost</li>
+                    <li><span class="important">Information Phase:</span> Gather data, define functions</li>
+                    <li><span class="important">Function Analysis:</span> Primary vs secondary functions</li>
+                    <li><span class="important">Creative Phase:</span> Brainstorm alternatives without judgment</li>
+                    <li><span class="important">Evaluation:</span> Score ideas on feasibility and impact</li>
+                    <li><span class="important">Development:</span> Detailed design of selected alternatives</li>
+                    <li><span class="important">Implementation:</span> Execute changes, track savings</li>
+                    <li><span class="important">Common Targets:</span> Over-design, obsolete specs, excess features</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔧 Pneumatic Systems</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Cylinder Force: F = P × A × η (η ≈ 0.9)</div>
+                <div class="formula">Flow Rate: CFM = (Cylinder Volume × Strokes/min) / 1728</div>
+                <ul>
+                    <li><span class="important">Working Pressure:</span> 6-8 bar typical industrial</li>
+                    <li><span class="important">Cylinder Sizes:</span> 32, 40, 50, 63, 80, 100mm bore common</li>
+                    <li><span class="important">Speed Control:</span> Meter-out for load, meter-in for no load</li>
+                    <li><span class="important">Valves:</span> 3/2, 5/2, 5/3 way directional control</li>
+                    <li><span class="important">FRL Unit:</span> Filter 5μm, Regulator, Lubricator</li>
+                    <li><span class="important">Tubing:</span> Polyurethane 4-12mm OD, push-fit connectors</li>
+                    <li><span class="important">Response Time:</span> Fast actuation, low inertia loads</li>
+                    <li><span class="important">Energy Cost:</span> More expensive than electric for continuous</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>📊 Statistical Analysis</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Mean: x̄ = Σx/n</div>
+                <div class="formula">Std Deviation: σ = √(Σ(x-x̄)²/n)</div>
+                <ul>
+                    <li><span class="important">Normal Distribution:</span> 68-95-99.7 rule (1σ-2σ-3σ)</li>
+                    <li><span class="important">Control Limits:</span> UCL = x̄ + 3σ, LCL = x̄ - 3σ</li>
+                    <li><span class="important">Cp Index:</span> (USL - LSL) / 6σ, measure potential</li>
+                    <li><span class="important">Cpk Index:</span> Min[(USL-x̄)/3σ, (x̄-LSL)/3σ], actual capability</li>
+                    <li><span class="important">Hypothesis Test:</span> t-test, ANOVA for comparing means</li>
+                    <li><span class="important">Confidence Interval:</span> x̄ ± t(s/√n) for 95% CI</li>
+                    <li><span class="important">Regression:</span> y = mx + b, find correlation</li>
+                    <li><span class="important">DOE:</span> Design of Experiments for optimization</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔄 Fatigue Design</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">S-N Curve: S_e = 0.5 × S_ut (endurance limit steel)</div>
+                <div class="formula">Goodman: σ_a/S_e + σ_m/S_ut = 1/n</div>
+                <ul>
+                    <li><span class="important">High Cycle:</span> >10⁴ cycles, elastic deformation</li>
+                    <li><span class="important">Low Cycle:</span> <10⁴ cycles, plastic deformation</li>
+                    <li><span class="important">Infinite Life:</span> Design below endurance limit</li>
+                    <li><span class="important">Surface Finish:</span> Ground (0.9), Machined (0.8), Hot rolled (0.5)</li>
+                    <li><span class="important">Size Factor:</span> Larger parts have lower endurance</li>
+                    <li><span class="important">Loading:</span> Bending (1.0), Axial (0.7), Torsion (0.6)</li>
+                    <li><span class="important">Stress Amplitude:</span> σ_a = (σ_max - σ_min) / 2</li>
+                    <li><span class="important">Mean Stress:</span> σ_m = (σ_max + σ_min) / 2</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🏭 Assembly Line Balancing</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Cycle Time: CT = Production time / Required output</div>
+                <div class="formula">Theoretical Min Stations: N = Σt / CT</div>
+                <ul>
+                    <li><span class="important">Precedence Diagram:</span> Map task dependencies</li>
+                    <li><span class="important">Assign Tasks:</span> Longest task first, respect precedence</li>
+                    <li><span class="important">Balance Efficiency:</span> η = Σt / (N × CT) × 100%</li>
+                    <li><span class="important">Smoothness Index:</span> Lower is better balanced</li>
+                    <li><span class="important">Bottleneck:</span> Station with longest time, limits throughput</li>
+                    <li><span class="important">Line Balancing:</span> Minimize idle time across stations</li>
+                    <li><span class="important">Flexibility:</span> Cross-train workers, rotate stations</li>
+                    <li><span class="important">Buffer Stocks:</span> Between stations to absorb variation</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>⚙️ Cam Design</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Follower Types:</span> Knife edge, roller, flat face</li>
+                    <li><span class="important">Motion Laws:</span> Uniform, parabolic, cycloidal, harmonic</li>
+                    <li><span class="important">Cycloidal:</span> No shock, smooth acceleration, best choice</li>
+                    <li><span class="important">Base Circle:</span> Smallest circle, determines cam size</li>
+                    <li><span class="important">Prime Circle:</span> Base circle + roller radius</li>
+                    <li><span class="important">Pressure Angle:</span> Keep <30° to prevent binding</li>
+                    <li><span class="important">Undercutting:</span> Avoid sharp cusps, increase base circle</li>
+                    <li><span class="important">Materials:</span> Hardened steel, cast iron for durability</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔋 Energy Storage Systems</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Flywheel Energy: E = ½Iω² = ½mr²ω²</div>
+                <div class="formula">Battery Energy: E = V × Ah × 3600 (Joules)</div>
+                <ul>
+                    <li><span class="important">Flywheels:</span> High power, short duration, mechanical</li>
+                    <li><span class="important">Batteries:</span> Lead-acid, Li-ion, flow batteries</li>
+                    <li><span class="important">Capacitors:</span> Very fast response, low energy density</li>
+                    <li><span class="important">CAES:</span> Compressed Air Energy Storage, large scale</li>
+                    <li><span class="important">Pumped Hydro:</span> Largest capacity, geographical limits</li>
+                    <li><span class="important">Thermal:</span> Molten salt, ice storage for HVAC</li>
+                    <li><span class="important">Hydrogen:</span> Fuel cells, clean, infrastructure needed</li>
+                    <li><span class="important">Selection:</span> Power vs Energy requirements, cost, life</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🎯 Optimization Methods</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Linear Programming:</span> Maximize/minimize linear objective</li>
+                    <li><span class="important">Simplex Method:</span> Solve LP problems iteratively</li>
+                    <li><span class="important">Gradient Descent:</span> Find local minimum, iterative</li>
+                    <li><span class="important">Genetic Algorithm:</span> Evolution-inspired, global search</li>
+                    <li><span class="important">Simulated Annealing:</span> Probabilistic, avoid local minima</li>
+                    <li><span class="important">Lagrange Multipliers:</span> Constrained optimization</li>
+                    <li><span class="important">FEA Optimization:</span> Topology, shape, size optimization</li>
+                    <li><span class="important">Multi-Objective:</span> Pareto front, trade-offs</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🌊 Water Hammer</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Pressure Rise: ΔP = ρ × c × ΔV</div>
+                <div class="formula">Wave Speed: c = √(K/ρ) ≈ 1000-1400 m/s water</div>
+                <ul>
+                    <li><span class="important">Cause:</span> Sudden valve closure, pump stop/start</li>
+                    <li><span class="important">Effects:</span> Pipe burst, joint failure, noise, vibration</li>
+                    <li><span class="important">Slow Closure:</span> Close valves gradually, 2T or more</li>
+                    <li><span class="important">Surge Tank:</span> Absorb pressure waves, open to atmosphere</li>
+                    <li><span class="important">Air Chambers:</span> Compressed air cushion, sealed vessel</li>
+                    <li><span class="important">Relief Valves:</span> Open at set pressure to protect system</li>
+                    <li><span class="important">Check Valves:</span> Slow-closing to prevent backflow surge</li>
+                    <li><span class="important">Design Factor:</span> 1.5-2.0× normal pressure capacity</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔧 Clutch & Brake Design</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Torque: T = μ × F × r_mean × n (plates)</div>
+                <div class="formula">Heat Generation: Q = T × ω × t</div>
+                <ul>
+                    <li><span class="important">Friction Clutch:</span> Single plate, multi-plate types</li>
+                    <li><span class="important">Cone Clutch:</span> Self-energizing, high torque capacity</li>
+                    <li><span class="important">Centrifugal:</span> Automatic engagement with speed</li>
+                    <li><span class="important">Electromagnetic:</span> Remote control, rapid engagement</li>
+                    <li><span class="important">Friction Material:</span> μ = 0.3-0.4, asbestos-free now</li>
+                    <li><span class="important">Heat Dissipation:</span> Critical for repeated use</li>
+                    <li><span class="important">Slip Time:</span> Minimize to reduce wear and heat</li>
+                    <li><span class="important">Service Factor:</span> 1.5-2.5 depending on application</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🎓 Tribology Basics</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Friction:</span> Resistance to relative motion between surfaces</li>
+                    <li><span class="important">Static Friction:</span> μ_s = 0.15-0.8 depending on materials</li>
+                    <li><span class="important">Kinetic Friction:</span> μ_k < μ_s, constant during motion</li>
+                    <li><span class="important">Lubrication Regimes:</span> Boundary, Mixed, Hydrodynamic</li>
+                    <li><span class="important">Stribeck Curve:</span> Friction vs (μN/P) relationship</li>
+                    <li><span class="important">Wear Types:</span> Adhesive, abrasive, fatigue, corrosive</li>
+                    <li><span class="important">Archard Equation:</span> Wear volume = K × F × L / H</li>
+                    <li><span class="important">Surface Texture:</span> Ra, Rz parameters affect friction</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔌 Servo Systems</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Closed Loop:</span> Feedback control, encoder or resolver</li>
+                    <li><span class="important">Positioning:</span> Accuracy ±0.01°, repeatability ±0.005°</li>
+                    <li><span class="important">Response Time:</span> <10ms typical, very fast</li>
+                    <li><span class="important">PID Control:</span> Proportional, Integral, Derivative tuning</li>
+                    <li><span class="important">Tuning Methods:</span> Ziegler-Nichols, trial & error</li>
+                    <li><span class="important">Overshoot:</span> Keep <5%, adjust damping</li>
+                    <li><span class="important">Applications:</span> CNC, robotics, packaging machines</li>
+                    <li><span class="important">Sizing:</span> Inertia ratio <10:1 motor to load</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🏗️ Crane Design Principles</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Safe Working Load: SWL = Breaking Load / Safety Factor</div>
+                <div class="formula">Moment: M = Load × Distance (stability check)</div>
+                <ul>
+                    <li><span class="important">Safety Factor:</span> 4-6 for wire rope, 5-8 for chains</li>
+                    <li><span class="important">Wire Rope:</span> 6×19, 6×37 constructions common</li>
+                    <li><span class="important">D/d Ratio:</span> Sheave diameter / rope diameter >18</li>
+                    <li><span class="important">Inspection:</span> Weekly visual, monthly detailed, annual load test</li>
+                    <li><span class="important">Discard:</span> 10% broken wires in one lay length</li>
+                    <li><span class="important">Load Chart:</span> Varies with radius, boom angle</li>
+                    <li><span class="important">Outriggers:</span> Must be fully extended and level</li>
+                    <li><span class="important">Operator:</span> Certified, daily pre-use inspection</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>💧 Seal Selection</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">O-Rings:</span> Most common, static and dynamic sealing</li>
+                    <li><span class="important">Oil Seals:</span> Rotating shafts, lip seal design</li>
+                    <li><span class="important">Mechanical Seals:</span> Pumps, rotating equipment, face seals</li>
+                    <li><span class="important">Gaskets:</span> Flange joints, compressed fiber, rubber, metal</li>
+                    <li><span class="important">Materials:</span> NBR (oil), EPDM (water), FKM (high temp)</li>
+                    <li><span class="important">Temperature:</span> Match material to operating range</li>
+                    <li><span class="important">Pressure:</span> Higher pressure needs backup rings</li>
+                    <li><span class="important">Surface Finish:</span> 0.4-1.6 μm Ra for dynamic seals</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🎯 Benchmarking Process</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Internal:</span> Compare within organization, departments</li>
+                    <li><span class="important">Competitive:</span> Direct competitors, same products</li>
+                    <li><span class="important">Functional:</span> Similar processes, different industry</li>
+                    <li><span class="important">Best-in-Class:</span> World leaders, regardless of industry</li>
+                    <li><span class="important">Metrics:</span> Define KPIs, baseline current performance</li>
+                    <li><span class="important">Data Collection:</span> Surveys, site visits, public data</li>
+                    <li><span class="important">Gap Analysis:</span> Identify performance differences</li>
+                    <li><span class="important">Action Plan:</span> Adapt best practices, implement, monitor</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🌡️ Insulation Materials</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Fiberglass:</span> k=0.04, cheap, itchy, up to 250°C</li>
+                    <li><span class="important">Mineral Wool:</span> k=0.035, fire resistant, 650°C max</li>
+                    <li><span class="important">Polyurethane:</span> k=0.025, best R-value, <110°C</li>
+                    <li><span class="important">Calcium Silicate:</span> k=0.06, high temp 650°C, pipes</li>
+                    <li><span class="important">Cellular Glass:</span> k=0.04, waterproof, 430°C</li>
+                    <li><span class="important">Aerogel:</span> k=0.013, best insulator, expensive</li>
+                    <li><span class="important">Thickness:</span> Economic thickness balances cost vs savings</li>
+                    <li><span class="important">Vapor Barrier:</span> Required for cold surfaces to prevent condensation</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔧 Alignment Techniques</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Straightedge:</span> Basic method, limited accuracy</li>
+                    <li><span class="important">Dial Indicator:</span> 0.02mm accuracy, time consuming</li>
+                    <li><span class="important">Laser Alignment:</span> 0.01mm accuracy, fast, digital display</li>
+                    <li><span class="important">Angular Misalignment:</span> Shafts not parallel</li>
+                    <li><span class="important">Offset Misalignment:</span> Centerlines don't coincide</li>
+                    <li><span class="important">Tolerances:</span> ±0.05mm typical for general machinery</li>
+                    <li><span class="important">Soft Foot:</span> Check before aligning, shim motor feet</li>
+                    <li><span class="important">Thermal Growth:</span> Consider hot alignment for high temps</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>📐 Tolerance Analysis</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Worst Case: Gap_max = Σ(max) - Σ(min)</div>
+                <div class="formula">RSS: Gap = √(Σtol²) (statistical method)</div>
+                <ul>
+                    <li><span class="important">Worst Case:</span> Conservative, 100% yield, expensive</li>
+                    <li><span class="important">Statistical:</span> 99.73% yield (6σ), more realistic</li>
+                    <li><span class="important">Monte Carlo:</span> Simulation with distributions</li>
+                    <li><span class="important">Unilateral:</span> Tolerance in one direction only</li>
+                    <li><span class="important">Bilateral:</span> ± tolerance, symmetric preferred</li>
+                    <li><span class="important">Cost Relationship:</span> Tighter tolerance = exponential cost</li>
+                    <li><span class="important">Assembly Tolerance:</span> More parts = wider total tolerance</li>
+                    <li><span class="important">Design Rule:</span> Only specify necessary precision</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔩 Thread Design</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Shear Stress: τ = 4F/(πd_m × L_e × n)</div>
+                <div class="formula">Engagement Length: L_e = 1.5d for steel-steel</div>
+                <ul>
+                    <li><span class="important">ISO Metric:</span> M6, M8, M10, M12, M16, M20 common</li>
+                    <li><span class="important">Pitch:</span> Coarse (standard), Fine (1.5, 1.25, 1.0)</li>
+                    <li><span class="important">Thread Forms:</span> 60° metric, 55° Whitworth, ACME</li>
+                    <li><span class="important">Thread Classes:</span> 6H/6g medium fit, 6H/5g6g close</li>
+                    <li><span class="important">Stripping:</span> Occurs when L_e too short</li>
+                    <li><span class="important">Self-Locking:</span> Lead angle < friction angle</li>
+                    <li><span class="important">Power Screws:</span> ACME, trapezoidal for motion</li>
+                    <li><span class="important">Thread Inserts:</span> Helicoil for soft materials</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>⚡ Power Factor Correction</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Reactive Power: Q = P × tan(θ) (kVAR)</div>
+                <div class="formula">Capacitor Size: C = Q/(2πfV²) (Farads)</div>
+                <ul>
+                    <li><span class="important">Target PF:</span> 0.95-0.98 optimal for cost savings</li>
+                    <li><span class="important">Benefits:</span> Reduce utility bill, lower I²R losses</li>
+                    <li><span class="important">Inductive Loads:</span> Motors, transformers cause lagging PF</li>
+                    <li><span class="important">Capacitor Banks:</span> Add leading reactive power</li>
+                    <li><span class="important">Automatic Control:</span> PF controller, step switching</li>
+                    <li><span class="important">Harmonics:</span> Can cause resonance, use reactors</li>
+                    <li><span class="important">Over-Correction:</span> Avoid leading PF, penalties apply</li>
+                    <li><span class="important">Location:</span> Install near large motor loads</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🌊 Pump Troubleshooting</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">No Flow:</span> Check rotation, prime, suction valve, impeller</li>
+                    <li><span class="important">Low Flow:</span> Cavitation, worn impeller, system resistance</li>
+                    <li><span class="important">High Vibration:</span> Misalignment, imbalance, cavitation</li>
+                    <li><span class="important">Overheating:</span> Low flow, bearing failure, misalignment</li>
+                    <li><span class="important">High Power:</span> High SG, wrong rotation, worn rings</li>
+                    <li><span class="important">Seal Leakage:</span> Dry running, contamination, wear</li>
+                    <li><span class="important">Noisy Operation:</span> Cavitation, air entrainment, bearing wear</li>
+                    <li><span class="important">Short Seal Life:</span> Misalignment, pipe strain, wrong fluid</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔧 Predictive Maintenance</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Vibration Analysis:</span> FFT, trending, spectrum comparison</li>
+                    <li><span class="important">Oil Analysis:</span> Wear particles, viscosity, contamination</li>
+                    <li><span class="important">Thermography:</span> IR camera, hot spots indicate problems</li>
+                    <li><span class="important">Ultrasonic Testing:</span> Leaks, bearing defects, electrical</li>
+                    <li><span class="important">Motor Current:</span> MCSA detects rotor, stator faults</li>
+                    <li><span class="important">Trending:</span> Track over time, predict failure point</li>
+                    <li><span class="important">Condition Based:</span> Maintain when condition dictates</li>
+                    <li><span class="important">ROI:</span> Reduce downtime 30-50%, extend life 20-40%</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🎯 TRIZ Innovation</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">40 Principles:</span> Segmentation, extraction, local quality</li>
+                    <li><span class="important">Contradictions:</span> Technical and physical contradictions</li>
+                    <li><span class="important">Ideality:</span> Increase benefits, reduce costs and harm</li>
+                    <li><span class="important">Resources:</span> Use what's already available</li>
+                    <li><span class="important">S-Curve:</span> Technology evolution pattern</li>
+                    <li><span class="important">Trimming:</span> Remove components, maintain function</li>
+                    <li><span class="important">Function Analysis:</span> Useful, harmful, insufficient</li>
+                    <li><span class="important">Pattern Library:</span> 1.5M patents analyzed for patterns</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🏗️ Concrete & Foundations</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Concrete Grades:</span> C20, C25, C30, C40 (MPa strength)</li>
+                    <li><span class="important">Mix Ratio:</span> 1:2:4 (cement:sand:aggregate) typical</li>
+                    <li><span class="important">Water/Cement:</span> 0.4-0.6 ratio, lower is stronger</li>
+                    <li><span class="important">Curing:</span> 7 days minimum, 28 days full strength</li>
+                    <li><span class="important">Foundation Types:</span> Isolated, combined, mat, pile</li>
+                    <li><span class="important">Bearing Capacity:</span> 100-300 kPa typical soil</li>
+                    <li><span class="important">Machine Foundations:</span> Dynamic analysis, isolation pads</li>
+                    <li><span class="important">Anchor Bolts:</span> L-bolts, J-bolts, embedded depth 15d</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>💨 Noise Control</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Sound Pressure Level: SPL = 20log(P/P_ref) dB</div>
+                <div class="formula">Distance: SPL_2 = SPL_1 - 20log(r_2/r_1)</div>
+                <ul>
+                    <li><span class="important">Exposure Limits:</span> 85 dB(A) for 8 hours max</li>
+                    <li><span class="important">Doubling Rule:</span> +3 dB doubles sound energy</li>
+                    <li><span class="important">Source Control:</span> Enclose, isolate, damp vibration</li>
+                    <li><span class="important">Path Control:</span> Barriers, distance, absorption</li>
+                    <li><span class="important">Receiver Control:</span> Ear plugs (-20 dB), muffs (-30 dB)</li>
+                    <li><span class="important">Silencers:</span> Absorptive, reactive, combination</li>
+                    <li><span class="important">Measurement:</span> Sound level meter, octave band analysis</li>
+                    <li><span class="important">A-Weighting:</span> Human ear response curve, use dB(A)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔋 Renewable Energy</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Solar PV:</span> 15-20% efficiency, 25-year lifespan</li>
+                    <li><span class="important">Wind Turbine:</span> Cut-in 3 m/s, rated 12 m/s, cut-out 25 m/s</li>
+                    <li><span class="important">Hydropower:</span> P = ρgQH, run-of-river or storage</li>
+                    <li><span class="important">Biomass:</span> Gasification, combustion, anaerobic digestion</li>
+                    <li><span class="important">Geothermal:</span> Heat pumps, direct use, power generation</li>
+                    <li><span class="important">Net Metering:</span> Export to grid, offset consumption</li>
+                    <li><span class="important">Capacity Factor:</span> Solar 15-20%, Wind 25-40%</li>
+                    <li><span class="important">LCOE:</span> Levelized Cost of Energy, ₱/kWh comparison</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔧 Robotic Systems</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">DOF:</span> Degrees of Freedom, 6-axis most versatile</li>
+                    <li><span class="important">Kinematics:</span> Forward and inverse calculations</li>
+                    <li><span class="important">End Effector:</span> Gripper, welder, spray gun, tool</li>
+                    <li><span class="important">Payload:</span> 5-500 kg typical industrial robots</li>
+                    <li><span class="important">Reach:</span> 0.5-3 m working envelope</li>
+                    <li><span class="important">Repeatability:</span> ±0.05 mm high precision robots</li>
+                    <li><span class="important">Programming:</span> Teach pendant, offline, vision-guided</li>
+                    <li><span class="important">Safety:</span> Light curtains, safe zones, collaborative</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🌡️ Cryogenic Systems</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Temperature Range:</span> <-150°C, down to -273°C (0K)</li>
+                    <li><span class="important">Liquid Nitrogen:</span> -196°C, inert, cheap coolant</li>
+                    <li><span class="important">Liquid Oxygen:</span> -183°C, fire hazard, medical use</li>
+                    <li><span class="important">Liquid Helium:</span> -269°C, superconductors, expensive</li>
+                    <li><span class="important">Insulation:</span> Vacuum jacketed, multi-layer insulation</li>
+                    <li><span class="important">Materials:</span> Stainless steel, aluminum, avoid brittle</li>
+                    <li><span class="important">Storage:</span> Dewar flasks, pressure building coils</li>
+                    <li><span class="important">Applications:</span> Medical, food freezing, metalworking</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🎓 Composite Materials</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Fiber Types:</span> Glass (E-glass), Carbon, Aramid (Kevlar)</li>
+                    <li><span class="important">Matrix:</span> Epoxy, polyester, vinyl ester resins</li>
+                    <li><span class="important">Fiber Forms:</span> Woven, unidirectional, chopped strand mat</li>
+                    <li><span class="important">Layup:</span> Hand layup, spray, vacuum bagging, RTM</li>
+                    <li><span class="important">Orientation:</span> 0°/90° biaxial, ±45° shear resistance</li>
+                    <li><span class="important">Strength:</span> 5-10× better than steel by weight</li>
+                    <li><span class="important">Applications:</span> Aerospace, automotive, sports equipment</li>
+                    <li><span class="important">Challenges:</span> Expensive, repair difficult, recycling</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔌 Control Systems</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Open Loop:</span> No feedback, simple, drift possible</li>
+                    <li><span class="important">Closed Loop:</span> Feedback control, accurate, stable</li>
+                    <li><span class="important">PID Controller:</span> P (response), I (steady state), D (stability)</li>
+                    <li><span class="important">Transfer Function:</span> G(s) = Y(s)/X(s) Laplace domain</li>
+                    <li><span class="important">Stability:</span> Routh-Hurwitz, Nyquist, Bode plots</li>
+                    <li><span class="important">On-Off Control:</span> Simple, oscillation around setpoint</li>
+                    <li><span class="important">Cascade Control:</span> Master-slave, better disturbance rejection</li>
+                    <li><span class="important">Feedforward:</span> Anticipate disturbances, fast response</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>💧 Water Treatment</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Screening:</span> Remove large debris, 6-50 mm bars</li>
+                    <li><span class="important">Coagulation:</span> Alum, ferric salts destabilize particles</li>
+                    <li><span class="important">Flocculation:</span> Gentle mixing forms flocs</li>
+                    <li><span class="important">Sedimentation:</span> Settle particles, 2-4 hours retention</li>
+                    <li><span class="important">Filtration:</span> Sand, carbon, membrane filters</li>
+                    <li><span class="important">Disinfection:</span> Chlorine 0.5-1.0 ppm residual</li>
+                    <li><span class="important">RO:</span> Reverse osmosis, 95-99% removal, high pressure</li>
+                    <li><span class="important">Testing:</span> pH, turbidity, TDS, bacteria count</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🏭 Ergonomics Principles</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Work Height:</span> Elbow height for precision work</li>
+                    <li><span class="important">Reach Zone:</span> Primary 40 cm, secondary 60 cm radius</li>
+                    <li><span class="important">Lifting:</span> Keep load close, bend knees, max 23 kg</li>
+                    <li><span class="important">Repetition:</span> Vary tasks, micro-breaks every 30 min</li>
+                    <li><span class="important">Seating:</span> Adjustable height, lumbar support, armrests</li>
+                    <li><span class="important">Lighting:</span> 300-750 lux depending on task</li>
+                    <li><span class="important">Temperature:</span> 20-24°C comfort zone for office</li>
+                    <li><span class="important">Anthropometry:</span> Design for 5th-95th percentile users</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔧 3D Printing Methods</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">FDM:</span> Fused deposition, cheapest, PLA/ABS/PETG</li>
+                    <li><span class="important">SLA:</span> Stereolithography, resin, smooth finish</li>
+                    <li><span class="important">SLS:</span> Selective laser sintering, nylon powder</li>
+                    <li><span class="important">Metal Printing:</span> DMLS, EBM for aerospace parts</li>
+                    <li><span class="important">Layer Height:</span> 0.1-0.3 mm, lower = smoother</li>
+                    <li><span class="important">Infill:</span> 20% general, 100% for strength</li>
+                    <li><span class="important">Support:</span> Required for overhangs >45°</li>
+                    <li><span class="important">Applications:</span> Prototypes, jigs, low-volume production</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>⚙️ Coupling Selection</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Rigid:</span> Sleeve, flange, precision alignment required</li>
+                    <li><span class="important">Flexible:</span> Jaw, pin & bush, elastomeric element</li>
+                    <li><span class="important">Universal Joint:</span> Angular misalignment up to 25°</li>
+                    <li><span class="important">Oldham:</span> Large parallel offset, low torque</li>
+                    <li><span class="important">Grid:</span> High torque, shock absorption, spring steel</li>
+                    <li><span class="important">Disc:</span> High speed, zero backlash, precision</li>
+                    <li><span class="important">Service Factor:</span> 1.5-2.0 for shock loads, 1.0 uniform</li>
+                    <li><span class="important">Torque Rating:</span> SF × Peak torque × 1.5 safety</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔬 Metallurgy Basics</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Crystal Structure:</span> FCC (Al), BCC (Fe), HCP (Mg)</li>
+                    <li><span class="important">Grain Size:</span> Smaller grains = higher strength</li>
+                    <li><span class="important">Phase Diagram:</span> Fe-C diagram, austenite, ferrite, cementite</li>
+                    <li><span class="important">Alloying:</span> Cr (corrosion), Ni (toughness), Mo (strength)</li>
+                    <li><span class="important">TTT Curves:</span> Time-Temperature-Transformation diagrams</li>
+                    <li><span class="important">Martensite:</span> Hardest phase, formed by rapid quench</li>
+                    <li><span class="important">Pearlite:</span> Ferrite + cementite layers, moderate strength</li>
+                    <li><span class="important">Austempering:</span> Bainite formation, tough & strong</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🌊 Cavitation Prevention</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">NPSH_Required: Check pump curve at flow rate</div>
+                <div class="formula">NPSH_Available: P_atm + P_static - P_vapor - h_friction</div>
+                <ul>
+                    <li><span class="important">Rule:</span> NPSH_A must exceed NPSH_R by 0.6m minimum</li>
+                    <li><span class="important">Symptoms:</span> Noise, vibration, pitting, loss of performance</li>
+                    <li><span class="important">Lower Pump:</span> Reduce suction lift, increase submergence</li>
+                    <li><span class="important">Larger Pipe:</span> Reduce friction loss in suction line</li>
+                    <li><span class="important">Slow Down:</span> Reduce impeller speed, lower NPSH_R</li>
+                    <li><span class="important">Cool Liquid:</span> Lower temperature reduces vapor pressure</li>
+                    <li><span class="important">Inducer:</span> Special impeller for low NPSH applications</li>
+                    <li><span class="important">Booster Pump:</span> Increase pressure upstream</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>📊 Reliability Engineering</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">MTBF: Mean Time Between Failures = Total time / Failures</div>
+                <div class="formula">Availability: A = MTBF / (MTBF + MTTR)</div>
+                <ul>
+                    <li><span class="important">Bathtub Curve:</span> Infant, useful life, wear-out periods</li>
+                    <li><span class="important">Weibull Analysis:</span> β<1 infant, β≈1 random, β>1 wear-out</li>
+                    <li><span class="important">Redundancy:</span> Parallel systems increase reliability</li>
+                    <li><span class="important">Series Systems:</span> R_total = R₁ × R₂ × R₃...</li>
+                    <li><span class="important">Parallel Systems:</span> R = 1 - (1-R₁)(1-R₂)(1-R₃)...</li>
+                    <li><span class="important">FTA:</span> Fault Tree Analysis, top-down approach</li>
+                    <li><span class="important">RBD:</span> Reliability Block Diagram visualization</li>
+                    <li><span class="important">Target:</span> 95-99% availability for critical systems</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔥 Combustion Systems</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Air/Fuel Ratio: AFR = mass_air / mass_fuel</div>
+                <div class="formula">Excess Air: EA = (AFR_actual - AFR_stoich) / AFR_stoich</div>
+                <ul>
+                    <li><span class="important">Stoichiometric:</span> Complete combustion, no excess</li>
+                    <li><span class="important">Excess Air:</span> 10-20% typical for complete combustion</li>
+                    <li><span class="important">Burner Types:</span> Atmospheric, forced draft, premix</li>
+                    <li><span class="important">Flame Stability:</span> Must avoid blowoff and flashback</li>
+                    <li><span class="important">NOx Formation:</span> High temp creates nitrogen oxides</li>
+                    <li><span class="important">CO Emissions:</span> Incomplete combustion indicator</li>
+                    <li><span class="important">Efficiency:</span> 80-85% typical, stack temp 150-200°C</li>
+                    <li><span class="important">Safety:</span> Flame scanner, purge cycle, interlocks</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🎯 DFMEA Process</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">RPN: Risk Priority Number = S × O × D</div>
+                <ul>
+                    <li><span class="important">Severity (S):</span> 1-10, impact of failure on customer</li>
+                    <li><span class="important">Occurrence (O):</span> 1-10, probability of failure happening</li>
+                    <li><span class="important">Detection (D):</span> 1-10, ability to detect before customer</li>
+                    <li><span class="important">High RPN:</span> >100 requires action, prioritize >200</li>
+                    <li><span class="important">Failure Modes:</span> All ways component can fail</li>
+                    <li><span class="important">Effects:</span> Impact on next level and end user</li>
+                    <li><span class="important">Controls:</span> Prevention (reduce O) or detection (reduce D)</li>
+                    <li><span class="important">Actions:</span> Design changes, testing, validation</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>⚡ Grounding Systems</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Purpose:</span> Safety, protect equipment, lightning protection</li>
+                    <li><span class="important">Resistance:</span> <5Ω for equipment, <1Ω for substations</li>
+                    <li><span class="important">Electrode Types:</span> Rod, plate, grid, chemical</li>
+                    <li><span class="important">Rod Depth:</span> 2.4-3m typical, longer in dry soil</li>
+                    <li><span class="important">Spacing:</span> Multiple rods 2× length apart minimum</li>
+                    <li><span class="important">Soil Treatment:</span> Salt, charcoal, chemical compounds</li>
+                    <li><span class="important">Testing:</span> Fall-of-potential method, 3-point test</li>
+                    <li><span class="important">Bonding:</span> All metal parts connected to ground</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🏭 Material Handling</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Conveyors:</span> Belt, roller, chain, overhead types</li>
+                    <li><span class="important">Belt Speed:</span> 0.5-2 m/s typical, 3-5 m/s high speed</li>
+                    <li><span class="important">Hoists:</span> Chain, wire rope, electric or manual</li>
+                    <li><span class="important">Cranes:</span> Overhead, gantry, jib, mobile types</li>
+                    <li><span class="important">AGV:</span> Automated Guided Vehicles, wire or laser guided</li>
+                    <li><span class="important">Pallet Jack:</span> Manual 2.5T, electric 4.5T typical</li>
+                    <li><span class="important">Forklift:</span> Counterbalance, reach, order picker types</li>
+                    <li><span class="important">Flow Rack:</span> FIFO, gravity feed, roller or wheel</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔧 Pneumatic Tools</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Impact Wrench:</span> 300-2000 Nm torque, loose/tighten</li>
+                    <li><span class="important">Grinder:</span> 4-9 inch, 10,000-20,000 RPM cutting/grinding</li>
+                    <li><span class="important">Drill:</span> Reversible, 10-13mm chuck, keyless common</li>
+                    <li><span class="important">Air Pressure:</span> 6-7 bar operating, regulated at tool</li>
+                    <li><span class="important">CFM Rating:</span> Match compressor capacity to tools</li>
+                    <li><span class="important">Lubrication:</span> In-line oiler, 1-2 drops per tool/day</li>
+                    <li><span class="important">Hose Size:</span> 8-10mm ID, quick disconnect fittings</li>
+                    <li><span class="important">Maintenance:</span> Drain moisture, check connections, oil</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🌡️ Heat Exchanger Types</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Q = U × A × LMTD (Log Mean Temp Difference)</div>
+                <div class="formula">LMTD = (ΔT₁ - ΔT₂) / ln(ΔT₁/ΔT₂)</div>
+                <ul>
+                    <li><span class="important">Shell & Tube:</span> Most common, cleanable, high pressure</li>
+                    <li><span class="important">Plate:</span> Compact, efficient, limited pressure/temp</li>
+                    <li><span class="important">Air-Cooled:</span> Finned tubes, no water required</li>
+                    <li><span class="important">Double Pipe:</span> Simple, small capacity, concentric pipes</li>
+                    <li><span class="important">Counter Flow:</span> Most efficient, best temperature approach</li>
+                    <li><span class="important">Parallel Flow:</span> Less efficient, easier temperature control</li>
+                    <li><span class="important">Fouling Factor:</span> 0.0002-0.001 m²K/W allowance</li>
+                    <li><span class="important">U-Value:</span> 500-2500 W/m²K typical range</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>📐 Sheet Metal Design</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Bend Allowance: BA = π(R + K×T) × θ/180</div>
+                <div class="formula">K-Factor: 0.33 for soft, 0.5 for hard materials</div>
+                <ul>
+                    <li><span class="important">Min Bend Radius:</span> 1× thickness soft, 2× hard material</li>
+                    <li><span class="important">Bend Relief:</span> Prevent tearing, 1× material thickness</li>
+                    <li><span class="important">Flange Length:</span> 4× thickness minimum for strength</li>
+                    <li><span class="important">Hole Spacing:</span> 2× diameter from edge, 3× between holes</li>
+                    <li><span class="important">Notches:</span> Round corners to reduce stress concentration</li>
+                    <li><span class="important">Grain Direction:</span> Bend perpendicular to rolling direction</li>
+                    <li><span class="important">Springback:</span> Over-bend 2-5° to compensate</li>
+                    <li><span class="important">Tolerances:</span> ±0.5mm for <6mm thick material</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔋 Diesel Generator</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Sizing:</span> 1.25× peak load for motor starting</li>
+                    <li><span class="important">Prime Power:</span> Unlimited hours, 10% overload for 1hr</li>
+                    <li><span class="important">Standby:</span> Emergency only, 70% average load</li>
+                    <li><span class="important">Fuel Consumption:</span> 0.25-0.3 L/kWh at full load</li>
+                    <li><span class="important">Oil Change:</span> 250-500 hours depending on load</li>
+                    <li><span class="important">Air Filter:</span> Clean 100hr, replace 500hr</li>
+                    <li><span class="important">Load Bank Test:</span> Monthly at 70-100% for 1-2 hours</li>
+                    <li><span class="important">Automatic Transfer:</span> <10 seconds switch time</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🎯 Kaizen Events</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Duration:</span> 3-5 days intensive improvement workshop</li>
+                    <li><span class="important">Team Size:</span> 6-10 people, cross-functional</li>
+                    <li><span class="important">Day 1:</span> Training, baseline measurement, current state</li>
+                    <li><span class="important">Day 2-3:</span> Brainstorm, implement quick wins</li>
+                    <li><span class="important">Day 4:</span> Test changes, measure improvements</li>
+                    <li><span class="important">Day 5:</span> Standardize, document, present results</li>
+                    <li><span class="important">Focus Areas:</span> Setup reduction, flow, quality, safety</li>
+                    <li><span class="important">Target:</span> 50% improvement in focused metric</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🌊 Fluid Power Symbols</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Pump:</span> Circle with arrow, fixed or variable</li>
+                    <li><span class="important">Motor:</span> Circle with arrow out, hydraulic motor</li>
+                    <li><span class="important">Cylinder:</span> Rectangle with rod, single/double acting</li>
+                    <li><span class="important">Valves:</span> Square/rectangle with ports and arrows</li>
+                    <li><span class="important">Check Valve:</span> Triangle with ball, flow one direction</li>
+                    <li><span class="important">Relief Valve:</span> Spring loaded, pressure protection</li>
+                    <li><span class="important">Filter:</span> Diamond shape, remove contamination</li>
+                    <li><span class="important">ISO 1219:</span> Standard for fluid power symbols</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔬 Hardness Testing</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Rockwell:</span> Most common, HRC (hard), HRB (soft)</li>
+                    <li><span class="important">Brinell:</span> Large ball indenter, 10mm diameter</li>
+                    <li><span class="important">Vickers:</span> Diamond pyramid, micro and macro scales</li>
+                    <li><span class="important">Shore:</span> Rubber and plastics, A (soft), D (hard)</li>
+                    <li><span class="important">Conversion:</span> Approximate only, not exact between scales</li>
+                    <li><span class="important">Surface Prep:</span> Flat, clean, stable support required</li>
+                    <li><span class="important">Spacing:</span> 3× indent diameter between tests</li>
+                    <li><span class="important">Applications:</span> QC, heat treat verification, sorting</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🎯 TPM Pillars</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Autonomous Maintenance:</span> Operators clean, inspect, lubricate</li>
+                    <li><span class="important">Planned Maintenance:</span> Scheduled PM, predictive maintenance</li>
+                    <li><span class="important">Quality Maintenance:</span> Design out defects at source</li>
+                    <li><span class="important">Focused Improvement:</span> Kaizen teams eliminate losses</li>
+                    <li><span class="important">Early Management:</span> Design for maintainability</li>
+                    <li><span class="important">Training:</span> Develop multi-skilled workforce</li>
+                    <li><span class="important">Safety/Environment:</span> Zero accidents, zero pollution</li>
+                    <li><span class="important">OEE Target:</span> World class = 85% or higher</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔧 Bolt Tightening Sequence</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Pattern:</span> Star/cross pattern from center outward</li>
+                    <li><span class="important">Stages:</span> 3-4 passes, gradually increasing torque</li>
+                    <li><span class="important">Pass 1:</span> 30% of final torque, all bolts</li>
+                    <li><span class="important">Pass 2:</span> 60% of final torque, same sequence</li>
+                    <li><span class="important">Pass 3:</span> 100% final torque, verify each bolt</li>
+                    <li><span class="important">Pass 4:</span> Check pass, ensure no loosening occurred</li>
+                    <li><span class="important">Flange Joints:</span> Critical for gasket compression uniformity</li>
+                    <li><span class="important">Marking:</span> Use paint to verify all bolts torqued</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>⚙️ Gearbox Design</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Center Distance: C = m(Z₁+Z₂)/2</div>
+                <div class="formula">Gear Ratio: i = N₁/N₂ = Z₂/Z₁</div>
+                <ul>
+                    <li><span class="important">Single Stage:</span> Max ratio 6:1 for spur, 10:1 helical</li>
+                    <li><span class="important">Multi-Stage:</span> Multiply ratios, i_total = i₁ × i₂ × i₃</li>
+                    <li><span class="important">Lubrication:</span> Splash for <5 m/s, forced for higher</li>
+                    <li><span class="important">Oil Level:</span> Submerge 2-3 teeth at rest position</li>
+                    <li><span class="important">Breather:</span> Prevent pressure buildup, filtration</li>
+                    <li><span class="important">Seals:</span> Lip seals at shaft exits, O-rings at covers</li>
+                    <li><span class="important">Bearings:</span> Tapered roller for high loads, ball for speed</li>
+                    <li><span class="important">Housing:</span> Cast iron rigid, aluminum for light duty</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🌡️ Thermal Imaging</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Temperature Range:</span> -20°C to 1500°C depending on camera</li>
+                    <li><span class="important">Emissivity:</span> Set correctly: 0.95 painted, 0.2 polished metal</li>
+                    <li><span class="important">Distance:</span> Maintain proper spot size ratio (D:S)</li>
+                    <li><span class="important">Electrical:</span> Hot spots indicate loose connections, overload</li>
+                    <li><span class="important">Mechanical:</span> Bearings, motors, gearboxes show temperature rise</li>
+                    <li><span class="important">Baseline:</span> Establish normal temps, trend over time</li>
+                    <li><span class="important">Action Levels:</span> +10°C investigate, +20°C urgent repair</li>
+                    <li><span class="important">Environment:</span> Consider ambient, wind, sun reflection</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔋 Inverter Basics</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Function:</span> DC to AC conversion, variable frequency/voltage</li>
+                    <li><span class="important">PWM:</span> Pulse Width Modulation creates AC waveform</li>
+                    <li><span class="important">Types:</span> Square wave, modified sine, pure sine wave</li>
+                    <li><span class="important">Efficiency:</span> 90-95% for good quality inverters</li>
+                    <li><span class="important">Motor Control:</span> V/f control, vector control for precision</li>
+                    <li><span class="important">Harmonics:</span> Filter required, THD <5% for sensitive loads</li>
+                    <li><span class="important">Braking:</span> Dynamic or regenerative braking capability</li>
+                    <li><span class="important">Protection:</span> Over-current, over-voltage, thermal protection</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>📐 Jig & Fixture Design</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">3-2-1 Principle:</span> 3 points primary, 2 secondary, 1 tertiary</li>
+                    <li><span class="important">Locating:</span> Restrict 6 DOF (3 translation, 3 rotation)</li>
+                    <li><span class="important">Clamping:</span> Oppose machining forces, perpendicular to locators</li>
+                    <li><span class="important">Fool-Proofing:</span> Only one correct way to load part</li>
+                    <li><span class="important">Clearance:</span> Easy loading/unloading, chip removal</li>
+                    <li><span class="important">Repeatability:</span> ±0.01mm positioning accuracy target</li>
+                    <li><span class="important">Materials:</span> Tool steel inserts, aluminum body common</li>
+                    <li><span class="important">Quick Change:</span> Minimize setup time, modular design</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🌊 Pump Curves</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">H-Q Curve:</span> Head vs flow, downward sloping typically</li>
+                    <li><span class="important">Efficiency Curve:</span> Peak at BEP (Best Efficiency Point)</li>
+                    <li><span class="important">Power Curve:</span> Increases with flow for centrifugal</li>
+                    <li><span class="important">NPSH Curve:</span> Required NPSH increases with flow</li>
+                    <li><span class="important">Operating Point:</span> Intersection of pump and system curves</li>
+                    <li><span class="important">System Curve:</span> Parabolic, H = H_static + K×Q²</li>
+                    <li><span class="important">Parallel Pumps:</span> Add flows at same head</li>
+                    <li><span class="important">Series Pumps:</span> Add heads at same flow</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔬 NDT Methods</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Visual (VT):</span> First inspection, 80% of defects found</li>
+                    <li><span class="important">Liquid Penetrant:</span> Surface cracks, non-magnetic materials</li>
+                    <li><span class="important">Magnetic Particle:</span> Surface & near-surface in ferromagnetic</li>
+                    <li><span class="important">Ultrasonic (UT):</span> Internal defects, thickness measurement</li>
+                    <li><span class="important">Radiography (RT):</span> X-ray or gamma, permanent record</li>
+                    <li><span class="important">Eddy Current:</span> Surface defects, conductivity, thickness</li>
+                    <li><span class="important">Acoustic Emission:</span> Active defects, crack growth monitoring</li>
+                    <li><span class="important">Certification:</span> ASNT Level I, II, III for inspectors</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>⚡ Transformer Basics</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Voltage Ratio: V₁/V₂ = N₁/N₂ (turns ratio)</div>
+                <div class="formula">Current Ratio: I₁/I₂ = N₂/N₁ (inverse)</div>
+                <ul>
+                    <li><span class="important">Efficiency:</span> 95-99% for distribution transformers</li>
+                    <li><span class="important">Cooling:</span> ONAN (oil natural air natural) most common</li>
+                    <li><span class="important">Oil Level:</span> Check weekly, maintain proper level</li>
+                    <li><span class="important">Temperature:</span> Oil temp <90°C, winding <105°C</li>
+                    <li><span class="important">Oil Testing:</span> Annual, check breakdown voltage, moisture</li>
+                    <li><span class="important">Tap Changer:</span> ±5% voltage adjustment typically</li>
+                    <li><span class="important">Protection:</span> Buchholz relay, pressure relief valve</li>
+                    <li><span class="important">Loading:</span> Can overload 120% for short periods</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🎯 Work Sampling</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Sample Size: n = 4p(1-p)/E² (E=accuracy)</div>
+                <ul>
+                    <li><span class="important">Purpose:</span> Determine time distribution of activities</li>
+                    <li><span class="important">Random Observations:</span> Use random number table for timing</li>
+                    <li><span class="important">Categories:</span> Productive, delay, idle, personal</li>
+                    <li><span class="important">Accuracy:</span> ±5% at 95% confidence typical</li>
+                    <li><span class="important">Sample Size:</span> 400 observations for 5% accuracy</li>
+                    <li><span class="important">Duration:</span> 1-2 weeks minimum for reliability</li>
+                    <li><span class="important">Analysis:</span> Calculate percentages, identify improvements</li>
+                    <li><span class="important">Applications:</span> Machine utilization, labor productivity</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔧 Spline Connections</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Types:</span> Parallel key, involute, straight-sided</li>
+                    <li><span class="important">Standards:</span> DIN 5480, ANSI B92.1, ISO 4156</li>
+                    <li><span class="important">Advantages:</span> Better load distribution than keys</li>
+                    <li><span class="important">Tooth Count:</span> 6 teeth minimum, 10-20 typical</li>
+                    <li><span class="important">Fit:</span> Sliding fit for axial movement capability</li>
+                    <li><span class="important">Torque Capacity:</span> 2-3× higher than equivalent key</li>
+                    <li><span class="important">Lubrication:</span> Required to prevent fretting wear</li>
+                    <li><span class="important">Manufacturing:</span> Broaching, hobbing, shaping, grinding</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🌡️ Psychrometrics</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Dry Bulb:</span> Actual air temperature measured</li>
+                    <li><span class="important">Wet Bulb:</span> Temperature with evaporative cooling</li>
+                    <li><span class="important">Dew Point:</span> Temperature at 100% RH, condensation starts</li>
+                    <li><span class="important">Relative Humidity:</span> Actual moisture / maximum possible</li>
+                    <li><span class="important">Humidity Ratio:</span> kg water / kg dry air (specific humidity)</li>
+                    <li><span class="important">Enthalpy:</span> Total heat content, kJ/kg dry air</li>
+                    <li><span class="important">Psychrometric Chart:</span> Visual tool for property relationships</li>
+                    <li><span class="important">Comfort Zone:</span> 24-26°C, 40-60% RH typical</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🏗️ Concrete Anchors</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Cast-in Anchors:</span> Strongest, embedded before pour</li>
+                    <li><span class="important">Expansion Anchors:</span> Wedge or sleeve, drilled hole</li>
+                    <li><span class="important">Chemical Anchors:</span> Epoxy/polyester resin, best for rebar</li>
+                    <li><span class="important">Screw Anchors:</span> Self-tapping, quick installation</li>
+                    <li><span class="important">Edge Distance:</span> 10× diameter minimum from edge</li>
+                    <li><span class="important">Embedment:</span> 8-15× diameter depth depending on type</li>
+                    <li><span class="important">Concrete Strength:</span> Minimum 17 MPa for most anchors</li>
+                    <li><span class="important">Testing:</span> Pull test 1.5× design load for critical</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>⚙️ Chain Drive Design</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Power Rating: P = (T × N) / 9549 (kW)</div>
+                <div class="formula">Chain Speed: V = (p × Z × N) / 60000 (m/s)</div>
+                <ul>
+                    <li><span class="important">Roller Chain:</span> ANSI 40, 50, 60, 80 common sizes</li>
+                    <li><span class="important">Min Teeth:</span> 17 teeth on smaller sprocket minimum</li>
+                    <li><span class="important">Max Ratio:</span> 7:1 single stage, more needs idler</li>
+                    <li><span class="important">Center Distance:</span> 30-50 pitches optimal</li>
+                    <li><span class="important">Sag:</span> 2-3% of center distance when horizontal</li>
+                    <li><span class="important">Lubrication:</span> Manual, drip, bath, or oil stream</li>
+                    <li><span class="important">Wear:</span> Replace at 3% elongation (1.5 links)</li>
+                    <li><span class="important">Service Factor:</span> 1.0-1.7 depending on shock loads</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔋 Solar PV Systems</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Panel Efficiency:</span> 15-22% for commercial modules</li>
+                    <li><span class="important">Peak Sun Hours:</span> 4-5 hours/day in Philippines</li>
+                    <li><span class="important">Tilt Angle:</span> 10-15° optimal for PH (near equator)</li>
+                    <li><span class="important">String Sizing:</span> Match inverter MPPT voltage range</li>
+                    <li><span class="important">Inverter Ratio:</span> 1.1-1.3× panel capacity to inverter</li>
+                    <li><span class="important">Shading:</span> Avoid completely, use optimizers if needed</li>
+                    <li><span class="important">Degradation:</span> 0.5-0.8% per year typical</li>
+                    <li><span class="important">ROI:</span> 5-8 years payback typical in PH</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔧 Press Fit Calculations</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Interference: δ = d_shaft - d_hole (negative)</div>
+                <div class="formula">Press Force: F = π × d × L × P × μ</div>
+                <ul>
+                    <li><span class="important">Light Press:</span> 0.001-0.002 mm/mm diameter</li>
+                    <li><span class="important">Medium Press:</span> 0.002-0.003 mm/mm diameter</li>
+                    <li><span class="important">Heavy Press:</span> 0.003-0.005 mm/mm diameter</li>
+                    <li><span class="important">Assembly:</span> Hydraulic press, cooling shaft, or heating hub</li>
+                    <li><span class="important">Temperature Method:</span> Heat hub 150-200°C for expansion</li>
+                    <li><span class="important">Freeze Method:</span> Cool shaft with dry ice or LN2</li>
+                    <li><span class="important">Torque Capacity:</span> T = μ × P × π × d² × L / 2</li>
+                    <li><span class="important">Surface Finish:</span> 1.6 μm Ra or better for good contact</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🌊 Bernoulli Applications</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">P₁/ρg + V₁²/2g + Z₁ = P₂/ρg + V₂²/2g + Z₂ + h_L</div>
+                <ul>
+                    <li><span class="important">Venturi Meter:</span> Measure flow rate, pressure differential</li>
+                    <li><span class="important">Orifice Plate:</span> Simple, cheap, 40-70% pressure loss</li>
+                    <li><span class="important">Pitot Tube:</span> Velocity measurement in ducts, pipes</li>
+                    <li><span class="important">Siphon:</span> Transfer liquid over obstacle without pump</li>
+                    <li><span class="important">Draft:</span> Chimney creates pressure difference for airflow</li>
+                    <li><span class="important">Hydraulic Jump:</span> Energy dissipation in open channels</li>
+                    <li><span class="important">Jet Pump:</span> Use high velocity jet to entrain fluid</li>
+                    <li><span class="important">Limitations:</span> Ideal fluid, steady flow, no friction losses</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>⚙️ Flywheel Design</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Energy Storage: E = ½Iω² (Joules)</div>
+                <div class="formula">Coefficient of Fluctuation: C_s = (ω_max - ω_min)/ω_avg</div>
+                <ul>
+                    <li><span class="important">Purpose:</span> Store rotational energy, smooth operation</li>
+                    <li><span class="important">Disk Type:</span> High speed, low mass, compact</li>
+                    <li><span class="important">Rim Type:</span> Low speed, high mass, traditional</li>
+                    <li><span class="important">Material:</span> Cast iron (safe), steel (higher energy)</li>
+                    <li><span class="important">Stress Limit:</span> Peripheral speed <50 m/s cast iron</li>
+                    <li><span class="important">Rim Thickness:</span> 0.5-2 times width typical</li>
+                    <li><span class="important">Safety Factor:</span> 8-12 for cast iron flywheels</li>
+                    <li><span class="important">Applications:</span> Engines, presses, shears, crushers</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔬 Metallographic Examination</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Sampling:</span> Cut section, avoid overheating during cutting</li>
+                    <li><span class="important">Mounting:</span> Resin or clamp for handling small samples</li>
+                    <li><span class="important">Grinding:</span> 120→240→400→600 grit progressive</li>
+                    <li><span class="important">Polishing:</span> 1μm then 0.25μm diamond paste to mirror finish</li>
+                    <li><span class="important">Etching:</span> Nital (2-5% HNO3) for steel, reveal structure</li>
+                    <li><span class="important">Microscopy:</span> Optical 50-1000×, SEM for higher magnification</li>
+                    <li><span class="important">Grain Size:</span> ASTM E112 standard, finer is stronger</li>
+                    <li><span class="important">Analysis:</span> Phases, inclusions, defects, heat treatment verification</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🎯 Poka-Yoke Examples</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Guide Pins:</span> Asymmetric location, only one orientation fits</li>
+                    <li><span class="important">Color Coding:</span> Visual differentiation of similar parts</li>
+                    <li><span class="important">Counters:</span> Verify correct number of operations completed</li>
+                    <li><span class="important">Limit Switches:</span> Detect presence/absence of parts</li>
+                    <li><span class="important">Templates:</span> Gauge ensures correct size/shape before processing</li>
+                    <li><span class="important">Sensors:</span> Photoelectric, proximity, pressure sensors</li>
+                    <li><span class="important">Checklists:</span> Procedural, signed off after each step</li>
+                    <li><span class="important">Interlock:</span> Prevent operation until all conditions met</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>💨 Duct Design</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Pressure Loss: ΔP = f × (L/D) × (ρV²/2)</div>
+                <div class="formula">Equivalent Diameter: D_e = 1.3(ab)^0.625/(a+b)^0.25</div>
+                <ul>
+                    <li><span class="important">Velocity:</span> Main 10-15 m/s, branch 5-10 m/s</li>
+                    <li><span class="important">Sizing Methods:</span> Equal friction, static regain, velocity</li>
+                    <li><span class="important">Aspect Ratio:</span> <4:1 for rectangular ducts</li>
+                    <li><span class="important">Straight Runs:</span> 5-10× diameter before/after fittings</li>
+                    <li><span class="important">Transitions:</span> <30° taper angle to prevent separation</li>
+                    <li><span class="important">Supports:</span> Every 3m horizontal, 4m vertical</li>
+                    <li><span class="important">Sealing:</span> Class A (tight), B (medium), C (loose)</li>
+                    <li><span class="important">Insulation:</span> Thermal and acoustic as required</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔋 Battery Maintenance</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Voltage Check:</span> Monthly, record each cell voltage</li>
+                    <li><span class="important">Specific Gravity:</span> 1.265 fully charged, 1.120 discharged</li>
+                    <li><span class="important">Equalization:</span> Quarterly, 2.35V/cell for 4-8 hours</li>
+                    <li><span class="important">Water Level:</span> Check monthly, use distilled water only</li>
+                    <li><span class="important">Temperature:</span> Ideal 25°C, derate capacity at extremes</li>
+                    <li><span class="important">Terminals:</span> Clean corrosion, tighten connections, anti-corrosion spray</li>
+                    <li><span class="important">Load Test:</span> Annual, discharge at rated current for specified time</li>
+                    <li><span class="important">Replacement:</span> When capacity <80% of rated capacity</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>📐 Tolerance Charts</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">IT Grades:</span> IT6-IT11 typical machining, lower = tighter</li>
+                    <li><span class="important">IT6:</span> ±0.008mm for 30mm diameter (precision)</li>
+                    <li><span class="important">IT7:</span> ±0.012mm for 30mm (close tolerance)</li>
+                    <li><span class="important">IT8:</span> ±0.020mm for 30mm (standard)</li>
+                    <li><span class="important">IT11:</span> ±0.080mm for 30mm (rough machining)</li>
+                    <li><span class="important">Fundamental Deviation:</span> Letter position (h, H, etc)</li>
+                    <li><span class="important">Holes:</span> H7, H8, H9 common (uppercase for holes)</li>
+                    <li><span class="important">Shafts:</span> h6, h7, g6, f7 common (lowercase for shafts)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🌡️ Expansion Joints</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Thermal Growth: ΔL = α × L × ΔT</div>
+                <ul>
+                    <li><span class="important">Bellows Type:</span> Axial, lateral, angular movement</li>
+                    <li><span class="important">Slip Type:</span> Packed or mechanical seal, maintenance needed</li>
+                    <li><span class="important">Ball Joint:</span> Angular rotation, high pressure</li>
+                    <li><span class="important">Loop Expansion:</span> Natural piping configuration</li>
+                    <li><span class="important">Guides:</span> Direct movement into expansion joint</li>
+                    <li><span class="important">Anchors:</span> Fixed points to control expansion direction</li>
+                    <li><span class="important">Spacing:</span> 30-50m between joints typical</li>
+                    <li><span class="important">Pre-compression:</span> Install at mid-temp, 50% compressed</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>⚙️ Epicyclic Gears</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Speed Ratio: i = 1 + (Z_ring/Z_sun)</div>
+                <ul>
+                    <li><span class="important">Components:</span> Sun gear, planet gears, ring gear, carrier</li>
+                    <li><span class="important">Advantages:</span> High ratio in compact space, multiple power paths</li>
+                    <li><span class="important">Ratios:</span> 3:1 to 10:1 single stage possible</li>
+                    <li><span class="important">Efficiency:</span> 95-98% per stage, better than worm gear</li>
+                    <li><span class="important">Load Sharing:</span> Multiple planets share load equally</li>
+                    <li><span class="important">Planet Count:</span> 3-6 planets typical for load distribution</li>
+                    <li><span class="important">Applications:</span> Automatic transmissions, wind turbines, helicopters</li>
+                    <li><span class="important">Lubrication:</span> Splash or pressure fed oil system</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔬 Coordinate Measuring</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">CMM Types:</span> Bridge, cantilever, gantry, horizontal arm</li>
+                    <li><span class="important">Accuracy:</span> 2-10 μm depending on size and type</li>
+                    <li><span class="important">Probe Types:</span> Touch trigger, scanning, optical, laser</li>
+                    <li><span class="important">Temperature:</span> 20°C ±1°C for precision measurement</li>
+                    <li><span class="important">Calibration:</span> Certified artifacts, annual calibration</li>
+                    <li><span class="important">Programming:</span> Manual, teach mode, or CAD import</li>
+                    <li><span class="important">GD&T:</span> Directly measure position, flatness, runout, etc</li>
+                    <li><span class="important">Output:</span> Dimensional report, color map, statistical analysis</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🎯 Taguchi Methods</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Robust Design:</span> Minimize variation, not just target mean</li>
+                    <li><span class="important">Orthogonal Arrays:</span> L4, L8, L16, L18 experiment designs</li>
+                    <li><span class="important">Signal-to-Noise:</span> S/N ratio maximizes performance</li>
+                    <li><span class="important">Control Factors:</span> Design parameters we can set</li>
+                    <li><span class="important">Noise Factors:</span> Uncontrollable variation sources</li>
+                    <li><span class="important">Inner/Outer Array:</span> Control factors × noise factors</li>
+                    <li><span class="important">Parameter Design:</span> Find optimal factor settings</li>
+                    <li><span class="important">Confirmation:</span> Verify predicted improvement achieved</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🔧 Screw Jack Design</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <div class="formula">Torque to Raise: T = (Wdm/2) × (L+πμdm)/(πdm-μL)</div>
+                <div class="formula">Efficiency: η = (tan α)/(tan(α+φ))</div>
+                <ul>
+                    <li><span class="important">Thread Types:</span> Square, ACME, trapezoidal for power</li>
+                    <li><span class="important">Lead:</span> Single for high load, multiple for speed</li>
+                    <li><span class="important">Self-Locking:</span> α < φ (lead angle < friction angle)</li>
+                    <li><span class="important">Efficiency:</span> 30-70% depending on friction and lead</li>
+                    <li><span class="important">Capacity:</span> 5-100 tons typical industrial jacks</li>
+                    <li><span class="important">Bearing:</span> Thrust bearing at top, collar at bottom</li>
+                    <li><span class="important">Safety Factor:</span> 2-3 for static, 4-6 for dynamic loads</li>
+                    <li><span class="important">Buckling:</span> Check column stability for long screws</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>💧 Steam Traps</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Float Type:</span> Continuous discharge, handles varying loads</li>
+                    <li><span class="important">Thermostatic:</span> Bellows, subcool discharge, freeze risk</li>
+                    <li><span class="important">Inverted Bucket:</span> Robust, can handle dirt, water hammer</li>
+                    <li><span class="important">Thermodynamic:</span> Simple, compact, for tracing lines</li>
+                    <li><span class="important">Sizing:</span> 2-3× condensate load for safety factor</li>
+                    <li><span class="important">Location:</span> Low points, after equipment, strainer before</li>
+                    <li><span class="important">Testing:</span> Visual (steam plume), acoustic, temperature</li>
+                    <li><span class="important">Failure:</span> Passing live steam wastes energy significantly</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title" onclick="toggle(this)">
+                <span>🌊 Slurry Pumping</span>
+                <span class="gear-icon">▼</span>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><span class="important">Concentration:</span> 10-50% solids by weight typical</li>
+                    <li><span class="important">Velocity:</span> 3-5 m/s minimum to prevent settling</li>
+                    <li><span class="important">Impeller:</span> Rubber lined, open or recessed vane</li>
+                    <li><span class="important">Wear Rate:</span> 10-100× higher than water pumping</li>
+                    <li><span class="important">NPSH:</span> Higher required due to density, viscosity</li>
+                    <li><span class="important">Materials:</span> Hard iron, rubber, polyurethane liners</li>
+                    <li><span class="important">Flushing:</span> Gland water, seal water systems essential</li>
+                    <li><span class="important">Monitoring:</span> Vibration, bearing temp, power consumption</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function toggle(element) {
+            const content = element.nextElementSibling;
+            const icon = element.querySelector('.gear-icon');
+            
+            content.classList.toggle('active');
+            icon.textContent = content.classList.contains('active') ? '▲' : '▼';
+        }
+    </script>
+</body>
+</html>
